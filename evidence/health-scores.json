@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-29T20:30:34Z",
+  "generated_at_utc": "2026-11-30T08:20:49Z",
   "summary": {
     "total_projects": 7,
     "average_health_score": 61.2,
@@ -19,7 +19,7 @@
         "maintenance": {
           "weight": 0.4,
           "score": 1.16,
-          "push_recency": 3.49,
+          "push_recency": 3.48,
           "issue_ratio": 0.0,
           "pr_response": 0.0
         },
@@ -33,7 +33,7 @@
           "weight": 0.2,
           "score": 10.0,
           "download_score": 10.0,
-          "downloads_last_week": 1232490
+          "downloads_last_week": 1234727
         },
         "risk": {
           "weight": 0.15,
@@ -44,7 +44,7 @@
         }
       },
       "stars": 2155,
-      "npm_downloads_last_week": 1232490,
+      "npm_downloads_last_week": 1234727,
       "status_label": "Maintainer Gap"
     },
     {
@@ -70,9 +70,9 @@
         },
         "popularity": {
           "weight": 0.2,
-          "score": 6.59,
-          "download_score": 6.59,
-          "downloads_last_week": 8948
+          "score": 6.6,
+          "download_score": 6.6,
+          "downloads_last_week": 9084
         },
         "risk": {
           "weight": 0.15,
@@ -83,7 +83,7 @@
         }
       },
       "stars": 2596,
-      "npm_downloads_last_week": 8948,
+      "npm_downloads_last_week": 9084,
       "status_label": "Maintainers Wanted"
     },
     {
@@ -91,7 +91,7 @@
       "repo": "jquery-tablesort",
       "repo_url": "https://github.com/kylefox/jquery-tablesort",
       "package": "jquery-tablesort",
-      "health_score": 55.2,
+      "health_score": 55.1,
       "risk_level": "warning",
       "breakdown": {
         "maintenance": {
@@ -109,20 +109,20 @@
         },
         "popularity": {
           "weight": 0.2,
-          "score": 7.64,
-          "download_score": 7.64,
-          "downloads_last_week": 38292
+          "score": 7.59,
+          "download_score": 7.59,
+          "downloads_last_week": 35964
         },
         "risk": {
           "weight": 0.15,
           "score": 5.5,
-          "days_since_push": 1780.0,
+          "days_since_push": 1781.0,
           "open_issues": 15,
           "open_tracked_prs": 1
         }
       },
       "stars": 255,
-      "npm_downloads_last_week": 38292,
+      "npm_downloads_last_week": 35964,
       "status_label": "Maintainers Wanted"
     },
     {
@@ -156,11 +156,11 @@
           "weight": 0.15,
           "score": 7.0,
           "days_since_push": 0.0,
-          "open_issues": 620,
+          "open_issues": 622,
           "open_tracked_prs": 0
         }
       },
-      "stars": 3934,
+      "stars": 3936,
       "npm_downloads_last_week": 0,
       "status_label": "Merged"
     },
@@ -195,11 +195,11 @@
           "weight": 0.15,
           "score": 7.0,
           "days_since_push": 0.0,
-          "open_issues": 3270,
+          "open_issues": 3274,
           "open_tracked_prs": 0
         }
       },
-      "stars": 78329,
+      "stars": 78341,
       "npm_downloads_last_week": 0,
       "status_label": "Open"
     },
@@ -213,8 +213,8 @@
       "breakdown": {
         "maintenance": {
           "weight": 0.4,
-          "score": 5.72,
-          "push_recency": 7.15,
+          "score": 5.71,
+          "push_recency": 7.14,
           "issue_ratio": 0.0,
           "pr_response": 10.0
         },
@@ -226,20 +226,20 @@
         },
         "popularity": {
           "weight": 0.2,
-          "score": 5.55,
-          "download_score": 5.55,
-          "downloads_last_week": 2144
+          "score": 5.56,
+          "download_score": 5.56,
+          "downloads_last_week": 2153
         },
         "risk": {
           "weight": 0.15,
           "score": 10.0,
-          "days_since_push": 87.0,
+          "days_since_push": 88.0,
           "open_issues": 34,
           "open_tracked_prs": 0
         }
       },
       "stars": 354,
-      "npm_downloads_last_week": 2144,
+      "npm_downloads_last_week": 2153,
       "status_label": "Maintainer Needed"
     },
     {
@@ -252,8 +252,8 @@
       "breakdown": {
         "maintenance": {
           "weight": 0.4,
-          "score": 6.59,
-          "push_recency": 9.77,
+          "score": 6.58,
+          "push_recency": 9.75,
           "issue_ratio": 0.0,
           "pr_response": 10.0
         },
@@ -267,7 +267,7 @@
           "weight": 0.2,
           "score": 10.0,
           "download_score": 10.0,
-          "downloads_last_week": 4976616
+          "downloads_last_week": 4971354
         },
         "risk": {
           "weight": 0.15,
@@ -278,7 +278,7 @@
         }
       },
       "stars": 3755,
-      "npm_downloads_last_week": 4976616,
+      "npm_downloads_last_week": 4971354,
       "status_label": "Open Backlog"
     }
   ]

@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-11-29T20:30:34Z",
-  "data_points": 634,
-  "oldest_snapshot": "2026-06-02T21:24:15Z",
+  "generated_at_utc": "2026-11-30T08:20:49Z",
+  "data_points": 633,
+  "oldest_snapshot": "2026-06-03T11:22:38Z",
   "trends": [
     {
       "repo": "extrabacon/python-shell",
@@ -50,11 +50,11 @@
     },
     {
       "repo": "kylefox/jquery-tablesort",
-      "current_score": 55.2,
+      "current_score": 55.1,
       "score_7d_ago": 55.8,
       "score_30d_ago": 54.7,
-      "delta_7d": -0.5999999999999943,
-      "delta_30d": 0.5,
+      "delta_7d": -0.6999999999999957,
+      "delta_30d": 0.3999999999999986,
       "trend": "stable"
     },
     {
