@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-01T02:01:54Z",
+  "generated_at_utc": "2026-12-02T02:27:26Z",
   "summary": {
     "total_projects": 7,
-    "average_health_score": 61.2,
+    "average_health_score": 61.1,
     "critical": 0,
     "warning": 3,
     "healthy": 4
@@ -18,8 +18,8 @@
       "breakdown": {
         "maintenance": {
           "weight": 0.4,
-          "score": 1.16,
-          "push_recency": 3.47,
+          "score": 1.15,
+          "push_recency": 3.46,
           "issue_ratio": 0.0,
           "pr_response": 0.0
         },
@@ -33,18 +33,18 @@
           "weight": 0.2,
           "score": 10.0,
           "download_score": 10.0,
-          "downloads_last_week": 1234727
+          "downloads_last_week": 1255619
         },
         "risk": {
           "weight": 0.15,
           "score": 6.0,
-          "days_since_push": 275.0,
+          "days_since_push": 276.0,
           "open_issues": 77,
           "open_tracked_prs": 1
         }
       },
       "stars": 2155,
-      "npm_downloads_last_week": 1234727,
+      "npm_downloads_last_week": 1255619,
       "status_label": "Maintainer Gap"
     },
     {
@@ -70,20 +70,20 @@
         },
         "popularity": {
           "weight": 0.2,
-          "score": 6.6,
-          "download_score": 6.6,
-          "downloads_last_week": 9084
+          "score": 6.61,
+          "download_score": 6.61,
+          "downloads_last_week": 9299
         },
         "risk": {
           "weight": 0.15,
           "score": 4.0,
-          "days_since_push": 957.0,
+          "days_since_push": 958.0,
           "open_issues": 78,
           "open_tracked_prs": 3
         }
       },
       "stars": 2596,
-      "npm_downloads_last_week": 9084,
+      "npm_downloads_last_week": 9299,
       "status_label": "Maintainers Wanted"
     },
     {
@@ -109,20 +109,20 @@
         },
         "popularity": {
           "weight": 0.2,
-          "score": 7.59,
-          "download_score": 7.59,
-          "downloads_last_week": 35964
+          "score": 7.55,
+          "download_score": 7.55,
+          "downloads_last_week": 34115
         },
         "risk": {
           "weight": 0.15,
           "score": 5.5,
-          "days_since_push": 1782.0,
+          "days_since_push": 1783.0,
           "open_issues": 15,
           "open_tracked_prs": 1
         }
       },
       "stars": 255,
-      "npm_downloads_last_week": 35964,
+      "npm_downloads_last_week": 34115,
       "status_label": "Maintainers Wanted"
     },
     {
@@ -156,11 +156,11 @@
           "weight": 0.15,
           "score": 7.0,
           "days_since_push": 0.0,
-          "open_issues": 621,
+          "open_issues": 639,
           "open_tracked_prs": 0
         }
       },
-      "stars": 3935,
+      "stars": 3941,
       "npm_downloads_last_week": 0,
       "status_label": "Merged"
     },
@@ -199,7 +199,7 @@
           "open_tracked_prs": 0
         }
       },
-      "stars": 78358,
+      "stars": 78387,
       "npm_downloads_last_week": 0,
       "status_label": "Open"
     },
@@ -208,13 +208,13 @@
       "repo": "react-hexgrid",
       "repo_url": "https://github.com/Hellenic/react-hexgrid",
       "package": "react-hexgrid",
-      "health_score": 65.0,
+      "health_score": 64.9,
       "risk_level": "healthy",
       "breakdown": {
         "maintenance": {
           "weight": 0.4,
-          "score": 5.71,
-          "push_recency": 7.12,
+          "score": 5.70,
+          "push_recency": 7.09,
           "issue_ratio": 0.0,
           "pr_response": 10.0
         },
@@ -226,20 +226,20 @@
         },
         "popularity": {
           "weight": 0.2,
-          "score": 5.56,
-          "download_score": 5.56,
-          "downloads_last_week": 2153
+          "score": 5.55,
+          "download_score": 5.55,
+          "downloads_last_week": 2137
         },
         "risk": {
           "weight": 0.15,
           "score": 10.0,
-          "days_since_push": 88.0,
+          "days_since_push": 89.0,
           "open_issues": 34,
           "open_tracked_prs": 0
         }
       },
       "stars": 354,
-      "npm_downloads_last_week": 2153,
+      "npm_downloads_last_week": 2137,
       "status_label": "Maintainer Needed"
     },
     {
@@ -247,13 +247,13 @@
       "repo": "rrule",
       "repo_url": "https://github.com/jkbrzt/rrule",
       "package": "rrule",
-      "health_score": 77.7,
+      "health_score": 77.6,
       "risk_level": "healthy",
       "breakdown": {
         "maintenance": {
           "weight": 0.4,
-          "score": 6.58,
-          "push_recency": 9.73,
+          "score": 6.56,
+          "push_recency": 9.69,
           "issue_ratio": 0.0,
           "pr_response": 10.0
         },
@@ -267,18 +267,18 @@
           "weight": 0.2,
           "score": 10.0,
           "download_score": 10.0,
-          "downloads_last_week": 4971354
+          "downloads_last_week": 5013342
         },
         "risk": {
           "weight": 0.15,
           "score": 6.5,
-          "days_since_push": 7.0,
+          "days_since_push": 8.0,
           "open_issues": 227,
           "open_tracked_prs": 1
         }
       },
-      "stars": 3755,
-      "npm_downloads_last_week": 4971354,
+      "stars": 3756,
+      "npm_downloads_last_week": 5013342,
       "status_label": "Open Backlog"
     }
   ]

@@ -1,13 +1,13 @@
 {
-  "generated_at_utc": "2026-12-01T02:01:31Z",
+  "generated_at_utc": "2026-12-02T02:27:09Z",
   "repo": {
     "owner": "grafana",
     "name": "grafana",
     "html_url": "https://github.com/grafana/grafana",
-    "stars": 78358,
-    "forks": 15059,
+    "stars": 78387,
+    "forks": 15061,
     "open_issues": 3246,
-    "pushed_at": "2026-12-01T01:33:54Z"
+    "pushed_at": "2026-12-02T01:43:21Z"
   },
   "npm": null,
   "tracked_prs": [
