@@ -1,13 +1,13 @@
 {
-  "generated_at_utc": "2026-12-05T07:44:44Z",
+  "generated_at_utc": "2026-12-05T20:29:09Z",
   "repo": {
     "owner": "lingdojo",
     "name": "kana-dojo",
     "html_url": "https://github.com/lingdojo/kana-dojo",
-    "stars": 3963,
-    "forks": 4074,
-    "open_issues": 698,
-    "pushed_at": "2026-12-05T06:46:11Z"
+    "stars": 3968,
+    "forks": 4079,
+    "open_issues": 703,
+    "pushed_at": "2026-12-05T20:16:00Z"
   },
   "npm": null,
   "tracked_prs": [
