@@ -1,7 +1,7 @@
 # Health Score Trends
 
-Generated: 2026-12-04T20:50:21Z
-Data points: 619 (oldest: 06/08/2026 05:01:21)
+Generated: 2026-12-05T07:44:56Z
+Data points: 619 (oldest: 06/08/2026 11:20:40)
 
 | Package | Current | 7d ago | Δ 7d | 30d ago | Δ 30d | Trend |
 |---|---|---|---|---|---|---|

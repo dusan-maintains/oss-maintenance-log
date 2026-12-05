@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-12-04T20:50:21Z",
+  "generated_at_utc": "2026-12-05T07:44:56Z",
   "data_points": 619,
-  "oldest_snapshot": "2026-06-08T05:01:21Z",
+  "oldest_snapshot": "2026-06-08T11:20:40Z",
   "trends": [
     {
       "repo": "extrabacon/python-shell",
