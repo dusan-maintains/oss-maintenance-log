@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-05T20:29:13Z",
+  "generated_at_utc": "2026-12-06T07:30:57Z",
   "repo": {
     "owner": "kylefox",
     "name": "jquery-modal",
@@ -11,9 +11,9 @@
   },
   "npm": {
     "package": "jquery-modal",
-    "downloads_last_week": 11102,
-    "start": "2026-11-28",
-    "end": "2026-12-04"
+    "downloads_last_week": 11115,
+    "start": "2026-11-29",
+    "end": "2026-12-05"
   },
   "tracked_prs": [
     {
