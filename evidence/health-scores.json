@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-07T08:09:11Z",
+  "generated_at_utc": "2026-12-08T01:59:31Z",
   "summary": {
     "total_projects": 7,
     "average_health_score": 61.3,
@@ -19,7 +19,7 @@
         "maintenance": {
           "weight": 0.4,
           "score": 1.13,
-          "push_recency": 3.39,
+          "push_recency": 3.38,
           "issue_ratio": 0.0,
           "pr_response": 0.0
         },
@@ -38,7 +38,7 @@
         "risk": {
           "weight": 0.15,
           "score": 6.0,
-          "days_since_push": 281.0,
+          "days_since_push": 282.0,
           "open_issues": 79,
           "open_tracked_prs": 1
         }
@@ -57,8 +57,8 @@
       "breakdown": {
         "maintenance": {
           "weight": 0.4,
-          "score": 3.42,
-          "push_recency": 0.25,
+          "score": 3.41,
+          "push_recency": 0.24,
           "issue_ratio": 0.0,
           "pr_response": 10.0
         },
@@ -77,7 +77,7 @@
         "risk": {
           "weight": 0.15,
           "score": 4.0,
-          "days_since_push": 963.0,
+          "days_since_push": 964.0,
           "open_issues": 78,
           "open_tracked_prs": 3
         }
@@ -116,7 +116,7 @@
         "risk": {
           "weight": 0.15,
           "score": 5.5,
-          "days_since_push": 1788.0,
+          "days_since_push": 1789.0,
           "open_issues": 15,
           "open_tracked_prs": 1
         }
@@ -156,11 +156,11 @@
           "weight": 0.15,
           "score": 7.0,
           "days_since_push": 0.0,
-          "open_issues": 714,
+          "open_issues": 680,
           "open_tracked_prs": 0
         }
       },
-      "stars": 3974,
+      "stars": 3977,
       "npm_downloads_last_week": 0,
       "status_label": "Merged"
     },
@@ -195,11 +195,11 @@
           "weight": 0.15,
           "score": 7.0,
           "days_since_push": 0.0,
-          "open_issues": 3183,
+          "open_issues": 3147,
           "open_tracked_prs": 0
         }
       },
-      "stars": 78509,
+      "stars": 78524,
       "npm_downloads_last_week": 0,
       "status_label": "Open"
     },
@@ -208,13 +208,13 @@
       "repo": "react-hexgrid",
       "repo_url": "https://github.com/Hellenic/react-hexgrid",
       "package": "react-hexgrid",
-      "health_score": 65.8,
+      "health_score": 65.7,
       "risk_level": "healthy",
       "breakdown": {
         "maintenance": {
           "weight": 0.4,
-          "score": 5.65,
-          "push_recency": 6.95,
+          "score": 5.64,
+          "push_recency": 6.93,
           "issue_ratio": 0.0,
           "pr_response": 10.0
         },
@@ -252,8 +252,8 @@
       "breakdown": {
         "maintenance": {
           "weight": 0.4,
-          "score": 6.50,
-          "push_recency": 9.49,
+          "score": 6.49,
+          "push_recency": 9.47,
           "issue_ratio": 0.0,
           "pr_response": 10.0
         },
@@ -272,8 +272,8 @@
         "risk": {
           "weight": 0.15,
           "score": 6.5,
-          "days_since_push": 13.0,
-          "open_issues": 228,
+          "days_since_push": 14.0,
+          "open_issues": 229,
           "open_tracked_prs": 1
         }
       },
