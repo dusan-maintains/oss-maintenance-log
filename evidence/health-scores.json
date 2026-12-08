@@ -1,58 +1,19 @@
 {
-  "generated_at_utc": "2026-12-08T01:59:31Z",
+  "generated_at_utc": "2026-12-08T18:24:38Z",
   "summary": {
     "total_projects": 7,
-    "average_health_score": 61.3,
+    "average_health_score": 63.2,
     "critical": 0,
-    "warning": 3,
-    "healthy": 4
+    "warning": 2,
+    "healthy": 5
   },
   "scores": [
-    {
-      "owner": "extrabacon",
-      "repo": "python-shell",
-      "repo_url": "https://github.com/extrabacon/python-shell",
-      "package": "python-shell",
-      "health_score": 52.9,
-      "risk_level": "warning",
-      "breakdown": {
-        "maintenance": {
-          "weight": 0.4,
-          "score": 1.13,
-          "push_recency": 3.38,
-          "issue_ratio": 0.0,
-          "pr_response": 0.0
-        },
-        "community": {
-          "weight": 0.25,
-          "score": 7.76,
-          "stars_score": 8.33,
-          "forks_score": 7.18
-        },
-        "popularity": {
-          "weight": 0.2,
-          "score": 10.0,
-          "download_score": 10.0,
-          "downloads_last_week": 1394796
-        },
-        "risk": {
-          "weight": 0.15,
-          "score": 6.0,
-          "days_since_push": 282.0,
-          "open_issues": 79,
-          "open_tracked_prs": 1
-        }
-      },
-      "stars": 2155,
-      "npm_downloads_last_week": 1394796,
-      "status_label": "Maintainer Gap"
-    },
     {
       "owner": "kylefox",
       "repo": "jquery-modal",
       "repo_url": "https://github.com/kylefox/jquery-modal",
       "package": "jquery-modal",
-      "health_score": 54.5,
+      "health_score": 54.4,
       "risk_level": "warning",
       "breakdown": {
         "maintenance": {
@@ -70,20 +31,20 @@
         },
         "popularity": {
           "weight": 0.2,
-          "score": 6.74,
-          "download_score": 6.74,
-          "downloads_last_week": 10995
+          "score": 6.72,
+          "download_score": 6.72,
+          "downloads_last_week": 10805
         },
         "risk": {
           "weight": 0.15,
           "score": 4.0,
-          "days_since_push": 964.0,
+          "days_since_push": 965.0,
           "open_issues": 78,
           "open_tracked_prs": 3
         }
       },
       "stars": 2596,
-      "npm_downloads_last_week": 10995,
+      "npm_downloads_last_week": 10805,
       "status_label": "Maintainers Wanted"
     },
     {
@@ -91,7 +52,7 @@
       "repo": "jquery-tablesort",
       "repo_url": "https://github.com/kylefox/jquery-tablesort",
       "package": "jquery-tablesort",
-      "health_score": 55.6,
+      "health_score": 55.5,
       "risk_level": "warning",
       "breakdown": {
         "maintenance": {
@@ -109,9 +70,9 @@
         },
         "popularity": {
           "weight": 0.2,
-          "score": 7.82,
-          "download_score": 7.82,
-          "downloads_last_week": 49183
+          "score": 7.8,
+          "download_score": 7.8,
+          "downloads_last_week": 47719
         },
         "risk": {
           "weight": 0.15,
@@ -122,7 +83,7 @@
         }
       },
       "stars": 255,
-      "npm_downloads_last_week": 49183,
+      "npm_downloads_last_week": 47719,
       "status_label": "Maintainers Wanted"
     },
     {
@@ -156,11 +117,11 @@
           "weight": 0.15,
           "score": 7.0,
           "days_since_push": 0.0,
-          "open_issues": 680,
+          "open_issues": 691,
           "open_tracked_prs": 0
         }
       },
-      "stars": 3977,
+      "stars": 3981,
       "npm_downloads_last_week": 0,
       "status_label": "Merged"
     },
@@ -195,11 +156,11 @@
           "weight": 0.15,
           "score": 7.0,
           "days_since_push": 0.0,
-          "open_issues": 3147,
+          "open_issues": 3142,
           "open_tracked_prs": 0
         }
       },
-      "stars": 78524,
+      "stars": 78541,
       "npm_downloads_last_week": 0,
       "status_label": "Open"
     },
@@ -208,13 +169,13 @@
       "repo": "react-hexgrid",
       "repo_url": "https://github.com/Hellenic/react-hexgrid",
       "package": "react-hexgrid",
-      "health_score": 65.7,
+      "health_score": 65.8,
       "risk_level": "healthy",
       "breakdown": {
         "maintenance": {
           "weight": 0.4,
           "score": 5.64,
-          "push_recency": 6.93,
+          "push_recency": 6.91,
           "issue_ratio": 0.0,
           "pr_response": 10.0
         },
@@ -226,21 +187,60 @@
         },
         "popularity": {
           "weight": 0.2,
-          "score": 6.05,
-          "download_score": 6.05,
-          "downloads_last_week": 4245
+          "score": 6.11,
+          "download_score": 6.11,
+          "downloads_last_week": 4634
         },
         "risk": {
           "weight": 0.15,
           "score": 10.0,
-          "days_since_push": 95.0,
+          "days_since_push": 96.0,
           "open_issues": 34,
           "open_tracked_prs": 0
         }
       },
       "stars": 354,
-      "npm_downloads_last_week": 4245,
+      "npm_downloads_last_week": 4634,
       "status_label": "Maintainer Needed"
+    },
+    {
+      "owner": "extrabacon",
+      "repo": "python-shell",
+      "repo_url": "https://github.com/extrabacon/python-shell",
+      "package": "python-shell",
+      "health_score": 66.2,
+      "risk_level": "healthy",
+      "breakdown": {
+        "maintenance": {
+          "weight": 0.4,
+          "score": 4.46,
+          "push_recency": 3.37,
+          "issue_ratio": 0.0,
+          "pr_response": 10.0
+        },
+        "community": {
+          "weight": 0.25,
+          "score": 7.76,
+          "stars_score": 8.33,
+          "forks_score": 7.18
+        },
+        "popularity": {
+          "weight": 0.2,
+          "score": 10.0,
+          "download_score": 10.0,
+          "downloads_last_week": 1401583
+        },
+        "risk": {
+          "weight": 0.15,
+          "score": 6.0,
+          "days_since_push": 282.0,
+          "open_issues": 79,
+          "open_tracked_prs": 1
+        }
+      },
+      "stars": 2156,
+      "npm_downloads_last_week": 1401583,
+      "status_label": "Maintainer Gap"
     },
     {
       "owner": "jkbrzt",
@@ -252,8 +252,8 @@
       "breakdown": {
         "maintenance": {
           "weight": 0.4,
-          "score": 6.49,
-          "push_recency": 9.47,
+          "score": 6.48,
+          "push_recency": 9.44,
           "issue_ratio": 0.0,
           "pr_response": 10.0
         },
@@ -267,18 +267,18 @@
           "weight": 0.2,
           "score": 10.0,
           "download_score": 10.0,
-          "downloads_last_week": 5957533
+          "downloads_last_week": 5999264
         },
         "risk": {
           "weight": 0.15,
           "score": 6.5,
-          "days_since_push": 14.0,
+          "days_since_push": 15.0,
           "open_issues": 229,
           "open_tracked_prs": 1
         }
       },
-      "stars": 3759,
-      "npm_downloads_last_week": 5957533,
+      "stars": 3760,
+      "npm_downloads_last_week": 5999264,
       "status_label": "Open Backlog"
     }
   ]
