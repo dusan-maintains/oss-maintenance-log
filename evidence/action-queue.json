@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-12-09T11:20:25Z",
+  "generated_at_utc": "2026-12-10T03:00:02Z",
   "open_actions": 1,
-  "urgent_actions": 0,
+  "urgent_actions": 1,
   "items": {
     "repository": "extrabacon/python-shell",
     "pr_number": 320,
@@ -9,9 +9,9 @@
     "pr_url": "https://github.com/extrabacon/python-shell/pull/320",
     "last_external_author": "fintroductions",
     "last_external_at": "12/08/2026 13:17:35",
-    "hours_since_last_external": 22.05,
-    "overdue_sla": false,
-    "priority": "normal",
+    "hours_since_last_external": 37.71,
+    "overdue_sla": true,
+    "priority": "urgent",
     "source_report": "review-sla-python-shell.json"
   }
 }
