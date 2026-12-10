@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-10T03:00:02Z",
+  "generated_at_utc": "2026-12-10T22:43:10Z",
   "summary": {
     "total_projects": 7,
     "average_health_score": 61.2,
@@ -13,13 +13,13 @@
       "repo": "python-shell",
       "repo_url": "https://github.com/extrabacon/python-shell",
       "package": "python-shell",
-      "health_score": 52.9,
+      "health_score": 52.8,
       "risk_level": "warning",
       "breakdown": {
         "maintenance": {
           "weight": 0.4,
-          "score": 1.12,
-          "push_recency": 3.35,
+          "score": 1.11,
+          "push_recency": 3.34,
           "issue_ratio": 0.0,
           "pr_response": 0.0
         },
@@ -33,18 +33,18 @@
           "weight": 0.2,
           "score": 10.0,
           "download_score": 10.0,
-          "downloads_last_week": 1405211
+          "downloads_last_week": 1401247
         },
         "risk": {
           "weight": 0.15,
           "score": 6.0,
-          "days_since_push": 284.0,
+          "days_since_push": 285.0,
           "open_issues": 79,
           "open_tracked_prs": 1
         }
       },
       "stars": 2155,
-      "npm_downloads_last_week": 1405211,
+      "npm_downloads_last_week": 1401247,
       "status_label": "Maintainer Gap"
     },
     {
@@ -52,7 +52,7 @@
       "repo": "jquery-modal",
       "repo_url": "https://github.com/kylefox/jquery-modal",
       "package": "jquery-modal",
-      "health_score": 54.4,
+      "health_score": 54.3,
       "risk_level": "warning",
       "breakdown": {
         "maintenance": {
@@ -70,20 +70,20 @@
         },
         "popularity": {
           "weight": 0.2,
-          "score": 6.7,
-          "download_score": 6.7,
-          "downloads_last_week": 10400
+          "score": 6.66,
+          "download_score": 6.66,
+          "downloads_last_week": 9840
         },
         "risk": {
           "weight": 0.15,
           "score": 4.0,
-          "days_since_push": 966.0,
+          "days_since_push": 967.0,
           "open_issues": 79,
           "open_tracked_prs": 3
         }
       },
       "stars": 2596,
-      "npm_downloads_last_week": 10400,
+      "npm_downloads_last_week": 9840,
       "status_label": "Maintainers Wanted"
     },
     {
@@ -91,7 +91,7 @@
       "repo": "jquery-tablesort",
       "repo_url": "https://github.com/kylefox/jquery-tablesort",
       "package": "jquery-tablesort",
-      "health_score": 55.4,
+      "health_score": 55.2,
       "risk_level": "warning",
       "breakdown": {
         "maintenance": {
@@ -109,9 +109,9 @@
         },
         "popularity": {
           "weight": 0.2,
-          "score": 7.74,
-          "download_score": 7.74,
-          "downloads_last_week": 43792
+          "score": 7.61,
+          "download_score": 7.61,
+          "downloads_last_week": 36870
         },
         "risk": {
           "weight": 0.15,
@@ -122,7 +122,7 @@
         }
       },
       "stars": 255,
-      "npm_downloads_last_week": 43792,
+      "npm_downloads_last_week": 36870,
       "status_label": "Maintainers Wanted"
     },
     {
@@ -156,11 +156,11 @@
           "weight": 0.15,
           "score": 7.0,
           "days_since_push": 0.0,
-          "open_issues": 719,
+          "open_issues": 705,
           "open_tracked_prs": 0
         }
       },
-      "stars": 3976,
+      "stars": 3978,
       "npm_downloads_last_week": 0,
       "status_label": "Merged"
     },
@@ -195,11 +195,11 @@
           "weight": 0.15,
           "score": 7.0,
           "days_since_push": 0.0,
-          "open_issues": 3129,
+          "open_issues": 3125,
           "open_tracked_prs": 0
         }
       },
-      "stars": 78571,
+      "stars": 78587,
       "npm_downloads_last_week": 0,
       "status_label": "Open"
     },
@@ -214,7 +214,7 @@
         "maintenance": {
           "weight": 0.4,
           "score": 5.62,
-          "push_recency": 6.87,
+          "push_recency": 6.85,
           "issue_ratio": 0.0,
           "pr_response": 10.0
         },
@@ -226,20 +226,20 @@
         },
         "popularity": {
           "weight": 0.2,
-          "score": 6.06,
-          "download_score": 6.06,
-          "downloads_last_week": 4296
+          "score": 6.08,
+          "download_score": 6.08,
+          "downloads_last_week": 4444
         },
         "risk": {
           "weight": 0.15,
           "score": 10.0,
-          "days_since_push": 97.0,
+          "days_since_push": 98.0,
           "open_issues": 34,
           "open_tracked_prs": 0
         }
       },
       "stars": 354,
-      "npm_downloads_last_week": 4296,
+      "npm_downloads_last_week": 4444,
       "status_label": "Maintainer Needed"
     },
     {
@@ -252,8 +252,8 @@
       "breakdown": {
         "maintenance": {
           "weight": 0.4,
-          "score": 6.46,
-          "push_recency": 9.39,
+          "score": 6.45,
+          "push_recency": 9.36,
           "issue_ratio": 0.0,
           "pr_response": 10.0
         },
@@ -267,18 +267,18 @@
           "weight": 0.2,
           "score": 10.0,
           "download_score": 10.0,
-          "downloads_last_week": 5952503
+          "downloads_last_week": 5900476
         },
         "risk": {
           "weight": 0.15,
           "score": 6.5,
-          "days_since_push": 16.0,
+          "days_since_push": 17.0,
           "open_issues": 230,
           "open_tracked_prs": 1
         }
       },
       "stars": 3760,
-      "npm_downloads_last_week": 5952503,
+      "npm_downloads_last_week": 5900476,
       "status_label": "Open Backlog"
     }
   ]

@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "run_started_at_utc": "2026-12-10T02:59:40Z",
-  "run_completed_at_utc": "2026-12-10T03:00:03Z",
-  "run_status": "success",
+  "run_started_at_utc": "2026-12-10T22:41:55Z",
+  "run_completed_at_utc": "2026-12-10T22:43:11Z",
+  "run_status": "partial_success",
   "config_version": 1,
   "summary": {
     "total_steps": 20,
-    "successful_steps": 20,
-    "failed_steps": 0,
+    "successful_steps": 15,
+    "failed_steps": 5,
     "skipped_steps": 0,
     "tracked_repositories": 7,
-    "fresh_repositories": 7,
-    "partial_repositories": 0,
-    "failed_repositories": 0
+    "fresh_repositories": 4,
+    "partial_repositories": 1,
+    "failed_repositories": 2
   },
   "global_steps": [
     {
@@ -108,15 +108,15 @@
     },
     {
       "repository": "lingdojo/kana-dojo",
-      "status": "fresh",
+      "status": "failed",
       "latest_snapshot_file": "latest-status-lingdojo-kana-dojo.json",
       "review_sla_file": "review-sla-kana-dojo.json",
       "steps": [
         {
           "name": "repository_snapshot",
           "scope": "lingdojo/kana-dojo",
-          "status": "success",
-          "message": "",
+          "status": "failed",
+          "message": "Fallback request failed for https://api.github.com/repos/lingdojo/kana-dojo",
           "outputs": [
             "latest-status-lingdojo-kana-dojo.json"
           ]
@@ -124,27 +124,30 @@
         {
           "name": "review_sla",
           "scope": "lingdojo/kana-dojo",
-          "status": "success",
-          "message": "",
+          "status": "failed",
+          "message": "Fallback request failed for https://api.github.com/repos/lingdojo/kana-dojo/issues/6309/comments",
           "outputs": [
             "review-sla-kana-dojo.json",
             "review-sla-kana-dojo.md"
           ]
         }
       ],
-      "errors": []
+      "errors": [
+        "Fallback request failed for https://api.github.com/repos/lingdojo/kana-dojo",
+        "Fallback request failed for https://api.github.com/repos/lingdojo/kana-dojo/issues/6309/comments"
+      ]
     },
     {
       "repository": "kylefox/jquery-modal",
-      "status": "fresh",
+      "status": "failed",
       "latest_snapshot_file": "latest-status-kylefox-jquery-modal.json",
       "review_sla_file": "review-sla.json",
       "steps": [
         {
           "name": "repository_snapshot",
           "scope": "kylefox/jquery-modal",
-          "status": "success",
-          "message": "",
+          "status": "failed",
+          "message": "Fallback request failed for https://api.github.com/repos/kylefox/jquery-modal",
           "outputs": [
             "latest-status-kylefox-jquery-modal.json"
           ]
@@ -152,27 +155,30 @@
         {
           "name": "review_sla",
           "scope": "kylefox/jquery-modal",
-          "status": "success",
-          "message": "",
+          "status": "failed",
+          "message": "Fallback request failed for https://api.github.com/repos/kylefox/jquery-modal/pulls/315/comments",
           "outputs": [
             "review-sla.json",
             "review-sla.md"
           ]
         }
       ],
-      "errors": []
+      "errors": [
+        "Fallback request failed for https://api.github.com/repos/kylefox/jquery-modal",
+        "Fallback request failed for https://api.github.com/repos/kylefox/jquery-modal/pulls/315/comments"
+      ]
     },
     {
       "repository": "kylefox/jquery-tablesort",
-      "status": "fresh",
+      "status": "partial",
       "latest_snapshot_file": "latest-status-kylefox-jquery-tablesort.json",
       "review_sla_file": "review-sla-tablesort.json",
       "steps": [
         {
           "name": "repository_snapshot",
           "scope": "kylefox/jquery-tablesort",
-          "status": "success",
-          "message": "",
+          "status": "failed",
+          "message": "Fallback request failed for https://api.github.com/repos/kylefox/jquery-tablesort",
           "outputs": [
             "latest-status-kylefox-jquery-tablesort.json"
           ]
@@ -188,7 +194,9 @@
           ]
         }
       ],
-      "errors": []
+      "errors": [
+        "Fallback request failed for https://api.github.com/repos/kylefox/jquery-tablesort"
+      ]
     },
     {
       "repository": "extrabacon/python-shell",
