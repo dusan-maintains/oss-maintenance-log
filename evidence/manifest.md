@@ -1,15 +1,15 @@
 # Refresh Manifest
 
-- Run status: partial_success
-- Started: 2026-12-10T22:41:55Z
-- Completed: 2026-12-10T22:43:11Z
+- Run status: success
+- Started: 2026-12-11T15:03:59Z
+- Completed: 2026-12-11T15:04:28Z
 - Total steps: 20
-- Successful steps: 15
-- Failed steps: 5
+- Successful steps: 20
+- Failed steps: 0
 - Skipped steps: 0
-- Fresh repositories: 4
-- Partial repositories: 1
-- Failed repositories: 2
+- Fresh repositories: 7
+- Partial repositories: 0
+- Failed repositories: 0
 
 ## Global Steps
 | Step | Status | Message |
@@ -25,9 +25,9 @@
 | Repository | Status | Errors |
 |---|---|---|
 | grafana/grafana | fresh | - |
-| lingdojo/kana-dojo | failed | Fallback request failed for https://api.github.com/repos/lingdojo/kana-dojo; Fallback request failed for https://api.github.com/repos/lingdojo/kana-dojo/issues/6309/comments |
-| kylefox/jquery-modal | failed | Fallback request failed for https://api.github.com/repos/kylefox/jquery-modal; Fallback request failed for https://api.github.com/repos/kylefox/jquery-modal/pulls/315/comments |
-| kylefox/jquery-tablesort | partial | Fallback request failed for https://api.github.com/repos/kylefox/jquery-tablesort |
+| lingdojo/kana-dojo | fresh | - |
+| kylefox/jquery-modal | fresh | - |
+| kylefox/jquery-tablesort | fresh | - |
 | extrabacon/python-shell | fresh | - |
 | jkbrzt/rrule | fresh | - |
 | Hellenic/react-hexgrid | fresh | - |

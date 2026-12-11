@@ -1,6 +1,6 @@
 # PR Review SLA Status
 
-Generated: 2026-12-10T22:42:49Z
+Generated: 2026-12-11T15:04:19Z
 Repository: `kylefox/jquery-tablesort`
 Contributor: `dusan-maintains`
 SLA: `24` hours
