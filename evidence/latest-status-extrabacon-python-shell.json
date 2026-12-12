@@ -1,13 +1,13 @@
 {
-  "generated_at_utc": "2026-12-11T15:04:21Z",
+  "generated_at_utc": "2026-12-12T09:33:18Z",
   "repo": {
     "owner": "extrabacon",
     "name": "python-shell",
     "html_url": "https://github.com/extrabacon/python-shell",
-    "stars": 2155,
+    "stars": 2154,
     "forks": 234,
-    "open_issues": 79,
-    "pushed_at": "2026-03-01T07:51:54Z"
+    "open_issues": 78,
+    "pushed_at": "2026-12-12T05:56:28Z"
   },
   "npm": {
     "package": "python-shell",

@@ -1,16 +1,16 @@
 {
-  "generated_at_utc": "2026-12-11T15:04:27Z",
-  "data_points": 603,
-  "oldest_snapshot": "2026-06-14T19:57:51Z",
+  "generated_at_utc": "2026-12-12T09:33:23Z",
+  "data_points": 602,
+  "oldest_snapshot": "2026-06-15T12:42:50Z",
   "trends": [
     {
       "repo": "extrabacon/python-shell",
-      "current_score": 52.8,
+      "current_score": 64.7,
       "score_7d_ago": 52.9,
       "score_30d_ago": 66.7,
-      "delta_7d": -0.10000000000000142,
-      "delta_30d": -13.900000000000006,
-      "trend": "stable"
+      "delta_7d": 11.800000000000004,
+      "delta_30d": -2.0,
+      "trend": "improving"
     },
     {
       "repo": "grafana/grafana",
@@ -24,37 +24,37 @@
     {
       "repo": "Hellenic/react-hexgrid",
       "current_score": 65.7,
-      "score_7d_ago": 65.4,
-      "score_30d_ago": 65.5,
-      "delta_7d": 0.29999999999999716,
-      "delta_30d": 0.20000000000000284,
+      "score_7d_ago": 65.7,
+      "score_30d_ago": 65.3,
+      "delta_7d": 0.0,
+      "delta_30d": 0.4000000000000057,
       "trend": "stable"
     },
     {
       "repo": "jkbrzt/rrule",
       "current_score": 77.1,
-      "score_7d_ago": 77.5,
+      "score_7d_ago": 77.4,
       "score_30d_ago": 59.2,
-      "delta_7d": -0.4000000000000057,
+      "delta_7d": -0.30000000000001137,
       "delta_30d": 17.89999999999999,
       "trend": "stable"
     },
     {
       "repo": "kylefox/jquery-modal",
       "current_score": 54.3,
-      "score_7d_ago": 54.4,
+      "score_7d_ago": 54.5,
       "score_30d_ago": 54.7,
-      "delta_7d": -0.10000000000000142,
+      "delta_7d": -0.20000000000000284,
       "delta_30d": -0.4000000000000057,
       "trend": "stable"
     },
     {
       "repo": "kylefox/jquery-tablesort",
       "current_score": 54.9,
-      "score_7d_ago": 55.4,
-      "score_30d_ago": 55.2,
-      "delta_7d": -0.5,
-      "delta_30d": -0.30000000000000426,
+      "score_7d_ago": 55.5,
+      "score_30d_ago": 55.3,
+      "delta_7d": -0.6000000000000014,
+      "delta_30d": -0.3999999999999986,
       "trend": "stable"
     },
     {
