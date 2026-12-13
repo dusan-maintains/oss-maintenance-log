@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-13T04:24:59Z",
+  "generated_at_utc": "2026-12-13T21:34:26Z",
   "summary": {
     "total_projects": 7,
     "average_health_score": 62.7,
@@ -33,18 +33,18 @@
           "weight": 0.2,
           "score": 6.69,
           "download_score": 6.69,
-          "downloads_last_week": 10277
+          "downloads_last_week": 10348
         },
         "risk": {
           "weight": 0.15,
           "score": 4.0,
-          "days_since_push": 969.0,
+          "days_since_push": 970.0,
           "open_issues": 79,
           "open_tracked_prs": 3
         }
       },
       "stars": 2596,
-      "npm_downloads_last_week": 10277,
+      "npm_downloads_last_week": 10348,
       "status_label": "Maintainers Wanted"
     },
     {
@@ -52,7 +52,7 @@
       "repo": "jquery-tablesort",
       "repo_url": "https://github.com/kylefox/jquery-tablesort",
       "package": "jquery-tablesort",
-      "health_score": 54.5,
+      "health_score": 54.4,
       "risk_level": "warning",
       "breakdown": {
         "maintenance": {
@@ -70,9 +70,9 @@
         },
         "popularity": {
           "weight": 0.2,
-          "score": 7.28,
-          "download_score": 7.28,
-          "downloads_last_week": 23232
+          "score": 7.23,
+          "download_score": 7.23,
+          "downloads_last_week": 21916
         },
         "risk": {
           "weight": 0.15,
@@ -83,7 +83,7 @@
         }
       },
       "stars": 255,
-      "npm_downloads_last_week": 23232,
+      "npm_downloads_last_week": 21916,
       "status_label": "Maintainers Wanted"
     },
     {
@@ -117,11 +117,11 @@
           "weight": 0.15,
           "score": 7.0,
           "days_since_push": 0.0,
-          "open_issues": 708,
+          "open_issues": 722,
           "open_tracked_prs": 0
         }
       },
-      "stars": 3985,
+      "stars": 3987,
       "npm_downloads_last_week": 0,
       "status_label": "Merged"
     },
@@ -130,13 +130,13 @@
       "repo": "grafana",
       "repo_url": "https://github.com/grafana/grafana",
       "package": null,
-      "health_score": 62.1,
+      "health_score": 62.2,
       "risk_level": "healthy",
       "breakdown": {
         "maintenance": {
           "weight": 0.4,
           "score": 6.66,
-          "push_recency": 9.98,
+          "push_recency": 9.99,
           "issue_ratio": 0.0,
           "pr_response": 10.0
         },
@@ -156,11 +156,11 @@
           "weight": 0.15,
           "score": 7.0,
           "days_since_push": 0.0,
-          "open_issues": 3114,
+          "open_issues": 3115,
           "open_tracked_prs": 0
         }
       },
-      "stars": 78514,
+      "stars": 78527,
       "npm_downloads_last_week": 0,
       "status_label": "Open"
     },
@@ -169,13 +169,13 @@
       "repo": "python-shell",
       "repo_url": "https://github.com/extrabacon/python-shell",
       "package": "python-shell",
-      "health_score": 64.7,
+      "health_score": 64.6,
       "risk_level": "healthy",
       "breakdown": {
         "maintenance": {
           "weight": 0.4,
-          "score": 3.32,
-          "push_recency": 9.96,
+          "score": 3.31,
+          "push_recency": 9.94,
           "issue_ratio": 0.0,
           "pr_response": 0.0
         },
@@ -189,18 +189,18 @@
           "weight": 0.2,
           "score": 10.0,
           "download_score": 10.0,
-          "downloads_last_week": 1375070
+          "downloads_last_week": 1355629
         },
         "risk": {
           "weight": 0.15,
           "score": 8.0,
-          "days_since_push": 1.0,
+          "days_since_push": 2.0,
           "open_issues": 78,
           "open_tracked_prs": 1
         }
       },
       "stars": 2154,
-      "npm_downloads_last_week": 1375070,
+      "npm_downloads_last_week": 1355629,
       "status_label": "Maintainer Gap"
     },
     {
@@ -208,13 +208,13 @@
       "repo": "react-hexgrid",
       "repo_url": "https://github.com/Hellenic/react-hexgrid",
       "package": "react-hexgrid",
-      "health_score": 65.4,
+      "health_score": 65.5,
       "risk_level": "healthy",
       "breakdown": {
         "maintenance": {
           "weight": 0.4,
-          "score": 5.60,
-          "push_recency": 6.79,
+          "score": 5.59,
+          "push_recency": 6.78,
           "issue_ratio": 0.0,
           "pr_response": 10.0
         },
@@ -226,20 +226,20 @@
         },
         "popularity": {
           "weight": 0.2,
-          "score": 6.0,
-          "download_score": 6.0,
-          "downloads_last_week": 4001
+          "score": 6.01,
+          "download_score": 6.01,
+          "downloads_last_week": 4061
         },
         "risk": {
           "weight": 0.15,
           "score": 10.0,
-          "days_since_push": 100.0,
+          "days_since_push": 101.0,
           "open_issues": 34,
           "open_tracked_prs": 0
         }
       },
       "stars": 354,
-      "npm_downloads_last_week": 4001,
+      "npm_downloads_last_week": 4061,
       "status_label": "Maintainer Needed"
     },
     {
@@ -247,13 +247,13 @@
       "repo": "rrule",
       "repo_url": "https://github.com/jkbrzt/rrule",
       "package": "rrule",
-      "health_score": 77.1,
+      "health_score": 77.0,
       "risk_level": "healthy",
       "breakdown": {
         "maintenance": {
           "weight": 0.4,
-          "score": 6.43,
-          "push_recency": 9.28,
+          "score": 6.42,
+          "push_recency": 9.26,
           "issue_ratio": 0.0,
           "pr_response": 10.0
         },
@@ -267,18 +267,18 @@
           "weight": 0.2,
           "score": 10.0,
           "download_score": 10.0,
-          "downloads_last_week": 5935937
+          "downloads_last_week": 6017424
         },
         "risk": {
           "weight": 0.15,
           "score": 6.5,
-          "days_since_push": 19.0,
+          "days_since_push": 20.0,
           "open_issues": 230,
           "open_tracked_prs": 1
         }
       },
-      "stars": 3760,
-      "npm_downloads_last_week": 5935937,
+      "stars": 3759,
+      "npm_downloads_last_week": 6017424,
       "status_label": "Open Backlog"
     }
   ]
