@@ -1,87 +1,5 @@
 [
   {
-    "timestamp": "2026-06-15T12:42:50Z",
-    "average": 54.8,
-    "scores": [
-      {
-        "repo": "Hellenic/react-hexgrid",
-        "score": 35.5,
-        "risk": "warning"
-      },
-      {
-        "repo": "kylefox/jquery-tablesort",
-        "score": 52.5,
-        "risk": "warning"
-      },
-      {
-        "repo": "kylefox/jquery-modal",
-        "score": 54.7,
-        "risk": "warning"
-      },
-      {
-        "repo": "extrabacon/python-shell",
-        "score": 58.9,
-        "risk": "warning"
-      },
-      {
-        "repo": "jkbrzt/rrule",
-        "score": 59.5,
-        "risk": "warning"
-      },
-      {
-        "repo": "lingdojo/kana-dojo",
-        "score": 60.4,
-        "risk": "healthy"
-      },
-      {
-        "repo": "grafana/grafana",
-        "score": 62.2,
-        "risk": "healthy"
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-06-15T21:24:43Z",
-    "average": 54.8,
-    "scores": [
-      {
-        "repo": "Hellenic/react-hexgrid",
-        "score": 35.5,
-        "risk": "warning"
-      },
-      {
-        "repo": "kylefox/jquery-tablesort",
-        "score": 52.5,
-        "risk": "warning"
-      },
-      {
-        "repo": "kylefox/jquery-modal",
-        "score": 54.7,
-        "risk": "warning"
-      },
-      {
-        "repo": "extrabacon/python-shell",
-        "score": 58.9,
-        "risk": "warning"
-      },
-      {
-        "repo": "jkbrzt/rrule",
-        "score": 59.5,
-        "risk": "warning"
-      },
-      {
-        "repo": "lingdojo/kana-dojo",
-        "score": 60.4,
-        "risk": "healthy"
-      },
-      {
-        "repo": "grafana/grafana",
-        "score": 62.2,
-        "risk": "healthy"
-      }
-    ]
-  },
-  {
     "timestamp": "2026-06-16T05:32:43Z",
     "average": 54.8,
     "scores": [
@@ -24672,6 +24590,47 @@
       {
         "repo": "Hellenic/react-hexgrid",
         "score": 65.7,
+        "risk": "healthy"
+      },
+      {
+        "repo": "jkbrzt/rrule",
+        "score": 77.1,
+        "risk": "healthy"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-13T04:24:59Z",
+    "average": 62.7,
+    "scores": [
+      {
+        "repo": "kylefox/jquery-modal",
+        "score": 54.4,
+        "risk": "warning"
+      },
+      {
+        "repo": "kylefox/jquery-tablesort",
+        "score": 54.5,
+        "risk": "warning"
+      },
+      {
+        "repo": "lingdojo/kana-dojo",
+        "score": 60.9,
+        "risk": "healthy"
+      },
+      {
+        "repo": "grafana/grafana",
+        "score": 62.1,
+        "risk": "healthy"
+      },
+      {
+        "repo": "extrabacon/python-shell",
+        "score": 64.7,
+        "risk": "healthy"
+      },
+      {
+        "repo": "Hellenic/react-hexgrid",
+        "score": 65.4,
         "risk": "healthy"
       },
       {
