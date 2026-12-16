@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-12-15T13:56:15Z",
-  "data_points": 594,
-  "oldest_snapshot": "2026-06-18T15:52:40Z",
+  "generated_at_utc": "2026-12-16T08:33:13Z",
+  "data_points": 592,
+  "oldest_snapshot": "2026-06-19T10:56:49Z",
   "trends": [
     {
       "repo": "extrabacon/python-shell",
@@ -25,18 +25,18 @@
       "repo": "Hellenic/react-hexgrid",
       "current_score": 65.3,
       "score_7d_ago": 65.8,
-      "score_30d_ago": 65.2,
+      "score_30d_ago": 65.1,
       "delta_7d": -0.5,
-      "delta_30d": 0.09999999999999432,
+      "delta_30d": 0.20000000000000284,
       "trend": "stable"
     },
     {
       "repo": "jkbrzt/rrule",
-      "current_score": 77.0,
+      "current_score": 76.9,
       "score_7d_ago": 77.3,
       "score_30d_ago": 59.2,
-      "delta_7d": -0.29999999999999716,
-      "delta_30d": 17.799999999999997,
+      "delta_7d": -0.3999999999999915,
+      "delta_30d": 17.700000000000003,
       "trend": "stable"
     },
     {
