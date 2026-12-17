@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-16T21:04:08Z",
+  "generated_at_utc": "2026-12-17T05:51:53Z",
   "summary": {
     "total_projects": 7,
     "average_health_score": 62.6,
@@ -38,7 +38,7 @@
         "risk": {
           "weight": 0.15,
           "score": 5.5,
-          "days_since_push": 1797.0,
+          "days_since_push": 1798.0,
           "open_issues": 15,
           "open_tracked_prs": 1
         }
@@ -117,11 +117,11 @@
           "weight": 0.15,
           "score": 7.0,
           "days_since_push": 0.0,
-          "open_issues": 676,
+          "open_issues": 690,
           "open_tracked_prs": 0
         }
       },
-      "stars": 4006,
+      "stars": 4008,
       "npm_downloads_last_week": 0,
       "status_label": "Merged"
     },
@@ -156,11 +156,11 @@
           "weight": 0.15,
           "score": 7.0,
           "days_since_push": 0.0,
-          "open_issues": 3125,
+          "open_issues": 3144,
           "open_tracked_prs": 0
         }
       },
-      "stars": 78572,
+      "stars": 78574,
       "npm_downloads_last_week": 0,
       "status_label": "Open"
     },
@@ -175,7 +175,7 @@
         "maintenance": {
           "weight": 0.4,
           "score": 3.27,
-          "push_recency": 9.82,
+          "push_recency": 9.81,
           "issue_ratio": 0.0,
           "pr_response": 0.0
         },
@@ -213,8 +213,8 @@
       "breakdown": {
         "maintenance": {
           "weight": 0.4,
-          "score": 5.57,
-          "push_recency": 6.7,
+          "score": 5.56,
+          "push_recency": 6.69,
           "issue_ratio": 0.0,
           "pr_response": 10.0
         },
@@ -253,7 +253,7 @@
         "maintenance": {
           "weight": 0.4,
           "score": 6.38,
-          "push_recency": 9.15,
+          "push_recency": 9.14,
           "issue_ratio": 0.0,
           "pr_response": 10.0
         },
