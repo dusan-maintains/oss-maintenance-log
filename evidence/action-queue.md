@@ -1,12 +1,12 @@
 # Action Queue
 
-Generated: 2026-12-17T13:02:52Z
+Generated: 2026-12-17T22:04:26Z
 - Open actions: 1
 - Urgent actions: 1
 
 | Priority | Repository | PR | Hours since external feedback | Last author | Last feedback at | Link |
 |---|---|---|---|---|---|---|
-| urgent | `extrabacon/python-shell` | #320 | 215.75 | fintroductions | 12/08/2026 13:17:35 | [link](https://github.com/extrabacon/python-shell/pull/320) |
+| urgent | `extrabacon/python-shell` | #320 | 224.78 | fintroductions | 12/08/2026 13:17:35 | [link](https://github.com/extrabacon/python-shell/pull/320) |
 
 Suggested quick reply template:
 

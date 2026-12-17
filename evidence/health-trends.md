@@ -1,7 +1,7 @@
 # Health Score Trends
 
-Generated: 2026-12-17T13:02:52Z
-Data points: 590 (oldest: 06/20/2026 14:30:02)
+Generated: 2026-12-17T22:04:26Z
+Data points: 589 (oldest: 06/21/2026 05:18:00)
 
 | Package | Current | 7d ago | Δ 7d | 30d ago | Δ 30d | Trend |
 |---|---|---|---|---|---|---|
@@ -9,6 +9,6 @@ Data points: 590 (oldest: 06/20/2026 14:30:02)
 | kylefox/jquery-modal | **54.3** | 54.3 | 0 | 54.7 | -0.4 | ➡️ stable |
 | lingdojo/kana-dojo | **60.9** | 60.9 | 0 | 60.9 | 0 | ➡️ stable |
 | grafana/grafana | **62.2** | 62.2 | 0 | 62.2 | 0 | ➡️ stable |
-| extrabacon/python-shell | **64.5** | 52.8 | +11.7 | 66.6 | -2.1 | 📈 improving |
-| Hellenic/react-hexgrid | **65** | 65.7 | -0.7 | 65 | 0 | ➡️ stable |
+| extrabacon/python-shell | **64.4** | 52.8 | +11.6 | 53.3 | +11.1 | 📈 improving |
+| Hellenic/react-hexgrid | **65** | 65.7 | -0.7 | 64.9 | +0.1 | ➡️ stable |
 | jkbrzt/rrule | **76.9** | 77.2 | -0.3 | 59.2 | +17.7 | ➡️ stable |
