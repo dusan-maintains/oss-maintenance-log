@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-17T22:04:26Z",
+  "generated_at_utc": "2026-12-18T05:22:10Z",
   "summary": {
     "total_projects": 7,
     "average_health_score": 62.5,
@@ -38,7 +38,7 @@
         "risk": {
           "weight": 0.15,
           "score": 5.5,
-          "days_since_push": 1798.0,
+          "days_since_push": 1799.0,
           "open_issues": 15,
           "open_tracked_prs": 1
         }
@@ -117,11 +117,11 @@
           "weight": 0.15,
           "score": 7.0,
           "days_since_push": 0.0,
-          "open_issues": 574,
+          "open_issues": 570,
           "open_tracked_prs": 0
         }
       },
-      "stars": 4013,
+      "stars": 4012,
       "npm_downloads_last_week": 0,
       "status_label": "Merged"
     },
@@ -156,11 +156,11 @@
           "weight": 0.15,
           "score": 7.0,
           "days_since_push": 0.0,
-          "open_issues": 3132,
+          "open_issues": 3126,
           "open_tracked_prs": 0
         }
       },
-      "stars": 78595,
+      "stars": 78596,
       "npm_downloads_last_week": 0,
       "status_label": "Open"
     },
@@ -175,7 +175,7 @@
         "maintenance": {
           "weight": 0.4,
           "score": 3.26,
-          "push_recency": 9.78,
+          "push_recency": 9.77,
           "issue_ratio": 0.0,
           "pr_response": 0.0
         },
@@ -213,8 +213,8 @@
       "breakdown": {
         "maintenance": {
           "weight": 0.4,
-          "score": 5.56,
-          "push_recency": 6.67,
+          "score": 5.55,
+          "push_recency": 6.66,
           "issue_ratio": 0.0,
           "pr_response": 10.0
         },
@@ -247,13 +247,13 @@
       "repo": "rrule",
       "repo_url": "https://github.com/jkbrzt/rrule",
       "package": "rrule",
-      "health_score": 76.9,
+      "health_score": 76.8,
       "risk_level": "healthy",
       "breakdown": {
         "maintenance": {
           "weight": 0.4,
           "score": 6.37,
-          "push_recency": 9.12,
+          "push_recency": 9.1,
           "issue_ratio": 0.0,
           "pr_response": 10.0
         },
