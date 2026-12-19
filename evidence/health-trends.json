@@ -1,15 +1,15 @@
 {
-  "generated_at_utc": "2026-12-19T17:04:10Z",
+  "generated_at_utc": "2026-12-19T21:17:35Z",
   "data_points": 589,
-  "oldest_snapshot": "2026-06-22T21:13:29Z",
+  "oldest_snapshot": "2026-06-23T04:20:25Z",
   "trends": [
     {
       "repo": "extrabacon/python-shell",
-      "current_score": 64.4,
+      "current_score": 64.3,
       "score_7d_ago": 64.7,
       "score_30d_ago": 53.2,
-      "delta_7d": -0.29999999999999716,
-      "delta_30d": 11.200000000000003,
+      "delta_7d": -0.4000000000000057,
+      "delta_30d": 11.099999999999994,
       "trend": "stable"
     },
     {

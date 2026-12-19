@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-19T17:04:10Z",
+  "generated_at_utc": "2026-12-19T21:17:34Z",
   "summary": {
     "total_projects": 7,
     "average_health_score": 62.4,
@@ -117,7 +117,7 @@
           "weight": 0.15,
           "score": 7.0,
           "days_since_push": 0.0,
-          "open_issues": 592,
+          "open_issues": 594,
           "open_tracked_prs": 0
         }
       },
@@ -155,12 +155,12 @@
         "risk": {
           "weight": 0.15,
           "score": 7.0,
-          "days_since_push": 0.0,
-          "open_issues": 3157,
+          "days_since_push": 1.0,
+          "open_issues": 3159,
           "open_tracked_prs": 0
         }
       },
-      "stars": 78620,
+      "stars": 78621,
       "npm_downloads_last_week": 0,
       "status_label": "Open"
     },
@@ -169,13 +169,13 @@
       "repo": "python-shell",
       "repo_url": "https://github.com/extrabacon/python-shell",
       "package": "python-shell",
-      "health_score": 64.4,
+      "health_score": 64.3,
       "risk_level": "healthy",
       "breakdown": {
         "maintenance": {
           "weight": 0.4,
           "score": 3.24,
-          "push_recency": 9.72,
+          "push_recency": 9.71,
           "issue_ratio": 0.0,
           "pr_response": 0.0
         },
@@ -194,7 +194,7 @@
         "risk": {
           "weight": 0.15,
           "score": 8.0,
-          "days_since_push": 7.0,
+          "days_since_push": 8.0,
           "open_issues": 80,
           "open_tracked_prs": 1
         }
@@ -214,7 +214,7 @@
         "maintenance": {
           "weight": 0.4,
           "score": 5.54,
-          "push_recency": 6.63,
+          "push_recency": 6.62,
           "issue_ratio": 0.0,
           "pr_response": 10.0
         },
