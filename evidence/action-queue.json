@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-19T05:11:27Z",
+  "generated_at_utc": "2026-12-19T12:05:49Z",
   "open_actions": 1,
   "urgent_actions": 1,
   "items": {
@@ -9,7 +9,7 @@
     "pr_url": "https://github.com/extrabacon/python-shell/pull/320",
     "last_external_author": "fintroductions",
     "last_external_at": "12/08/2026 13:17:35",
-    "hours_since_last_external": 255.9,
+    "hours_since_last_external": 262.8,
     "overdue_sla": true,
     "priority": "urgent",
     "source_report": "review-sla-python-shell.json"
