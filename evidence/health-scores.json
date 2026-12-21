@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-21T05:39:56Z",
+  "generated_at_utc": "2026-12-21T15:18:37Z",
   "summary": {
     "total_projects": 7,
-    "average_health_score": 62.4,
+    "average_health_score": 62.3,
     "critical": 0,
     "warning": 2,
     "healthy": 5
@@ -13,7 +13,7 @@
       "repo": "jquery-tablesort",
       "repo_url": "https://github.com/kylefox/jquery-tablesort",
       "package": "jquery-tablesort",
-      "health_score": 53.8,
+      "health_score": 53.7,
       "risk_level": "warning",
       "breakdown": {
         "maintenance": {
@@ -31,9 +31,9 @@
         },
         "popularity": {
           "weight": 0.2,
-          "score": 6.96,
-          "download_score": 6.96,
-          "downloads_last_week": 15008
+          "score": 6.9,
+          "download_score": 6.9,
+          "downloads_last_week": 13734
         },
         "risk": {
           "weight": 0.15,
@@ -44,7 +44,7 @@
         }
       },
       "stars": 255,
-      "npm_downloads_last_week": 15008,
+      "npm_downloads_last_week": 13734,
       "status_label": "Maintainers Wanted"
     },
     {
@@ -72,7 +72,7 @@
           "weight": 0.2,
           "score": 6.61,
           "download_score": 6.61,
-          "downloads_last_week": 9207
+          "downloads_last_week": 9265
         },
         "risk": {
           "weight": 0.15,
@@ -83,7 +83,7 @@
         }
       },
       "stars": 2596,
-      "npm_downloads_last_week": 9207,
+      "npm_downloads_last_week": 9265,
       "status_label": "Maintainers Wanted"
     },
     {
@@ -103,8 +103,8 @@
         },
         "community": {
           "weight": 0.25,
-          "score": 9.5,
-          "stars_score": 9.01,
+          "score": 9.51,
+          "stars_score": 9.02,
           "forks_score": 10.0
         },
         "popularity": {
@@ -117,11 +117,11 @@
           "weight": 0.15,
           "score": 7.0,
           "days_since_push": 0.0,
-          "open_issues": 603,
+          "open_issues": 558,
           "open_tracked_prs": 0
         }
       },
-      "stars": 4034,
+      "stars": 4037,
       "npm_downloads_last_week": 0,
       "status_label": "Merged"
     },
@@ -135,8 +135,8 @@
       "breakdown": {
         "maintenance": {
           "weight": 0.4,
-          "score": 6.66,
-          "push_recency": 9.99,
+          "score": 6.67,
+          "push_recency": 10.0,
           "issue_ratio": 0.0,
           "pr_response": 10.0
         },
@@ -156,11 +156,11 @@
           "weight": 0.15,
           "score": 7.0,
           "days_since_push": 0.0,
-          "open_issues": 3115,
+          "open_issues": 3114,
           "open_tracked_prs": 0
         }
       },
-      "stars": 78642,
+      "stars": 78645,
       "npm_downloads_last_week": 0,
       "status_label": "Open"
     },
@@ -174,8 +174,8 @@
       "breakdown": {
         "maintenance": {
           "weight": 0.4,
-          "score": 3.22,
-          "push_recency": 9.66,
+          "score": 3.21,
+          "push_recency": 9.64,
           "issue_ratio": 0.0,
           "pr_response": 0.0
         },
@@ -189,7 +189,7 @@
           "weight": 0.2,
           "score": 10.0,
           "download_score": 10.0,
-          "downloads_last_week": 1235487
+          "downloads_last_week": 1237314
         },
         "risk": {
           "weight": 0.15,
@@ -200,7 +200,7 @@
         }
       },
       "stars": 2154,
-      "npm_downloads_last_week": 1235487,
+      "npm_downloads_last_week": 1237314,
       "status_label": "Maintainer Gap"
     },
     {
@@ -208,13 +208,13 @@
       "repo": "react-hexgrid",
       "repo_url": "https://github.com/Hellenic/react-hexgrid",
       "package": "react-hexgrid",
-      "health_score": 64.4,
+      "health_score": 64.3,
       "risk_level": "healthy",
       "breakdown": {
         "maintenance": {
           "weight": 0.4,
           "score": 5.53,
-          "push_recency": 6.59,
+          "push_recency": 6.58,
           "issue_ratio": 0.0,
           "pr_response": 10.0
         },
@@ -226,20 +226,20 @@
         },
         "popularity": {
           "weight": 0.2,
-          "score": 5.6,
-          "download_score": 5.6,
-          "downloads_last_week": 2302
+          "score": 5.59,
+          "download_score": 5.59,
+          "downloads_last_week": 2250
         },
         "risk": {
           "weight": 0.15,
           "score": 10.0,
-          "days_since_push": 108.0,
+          "days_since_push": 109.0,
           "open_issues": 33,
           "open_tracked_prs": 0
         }
       },
       "stars": 354,
-      "npm_downloads_last_week": 2302,
+      "npm_downloads_last_week": 2250,
       "status_label": "Maintainer Needed"
     },
     {
@@ -253,7 +253,7 @@
         "maintenance": {
           "weight": 0.4,
           "score": 6.33,
-          "push_recency": 9.0,
+          "push_recency": 8.99,
           "issue_ratio": 0.0,
           "pr_response": 10.0
         },
@@ -267,18 +267,18 @@
           "weight": 0.2,
           "score": 10.0,
           "download_score": 10.0,
-          "downloads_last_week": 6047423
+          "downloads_last_week": 5927436
         },
         "risk": {
           "weight": 0.15,
           "score": 6.5,
-          "days_since_push": 27.0,
+          "days_since_push": 28.0,
           "open_issues": 231,
           "open_tracked_prs": 1
         }
       },
       "stars": 3760,
-      "npm_downloads_last_week": 6047423,
+      "npm_downloads_last_week": 5927436,
       "status_label": "Open Backlog"
     }
   ]
