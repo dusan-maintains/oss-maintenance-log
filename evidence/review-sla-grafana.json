@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-22T00:34:24Z",
+  "generated_at_utc": "2026-12-22T13:59:23Z",
   "repository": "grafana/grafana",
   "contributor": "dusan-maintains",
   "sla_hours": 24,
@@ -23,7 +23,7 @@
       "last_external_url": "https://github.com/grafana/grafana/pull/119212#issuecomment-4248674499",
       "last_own_after_external_at": null,
       "needs_response": false,
-      "hours_since_last_external": 6022.21,
+      "hours_since_last_external": 6035.63,
       "overdue_sla": false
     }
   ]
