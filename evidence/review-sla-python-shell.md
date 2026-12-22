@@ -1,6 +1,6 @@
 # PR Review SLA Status
 
-Generated: 2026-12-21T15:18:32Z
+Generated: 2026-12-22T00:34:34Z
 Repository: `extrabacon/python-shell`
 Contributor: `dusan-maintains`
 SLA: `24` hours
@@ -13,4 +13,4 @@ SLA: `24` hours
 ## Details
 | PR | State | Needs response | Hours since external feedback | Overdue | Last external author | Last external at | Link |
 |---|---|---|---|---|---|---|---|
-| #320 | open | yes | 314.02 | yes | fintroductions | 12/08/2026 13:17:35 | [link](https://github.com/extrabacon/python-shell/pull/320) |
+| #320 | open | yes | 323.28 | yes | fintroductions | 12/08/2026 13:17:35 | [link](https://github.com/extrabacon/python-shell/pull/320) |
