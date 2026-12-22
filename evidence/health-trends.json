@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-12-22T13:59:39Z",
-  "data_points": 587,
-  "oldest_snapshot": "2026-06-25T15:13:06Z",
+  "generated_at_utc": "2026-12-22T23:05:55Z",
+  "data_points": 586,
+  "oldest_snapshot": "2026-06-26T04:39:50Z",
   "trends": [
     {
       "repo": "extrabacon/python-shell",
@@ -33,9 +33,9 @@
     {
       "repo": "jkbrzt/rrule",
       "current_score": 76.6,
-      "score_7d_ago": 77.0,
+      "score_7d_ago": 76.9,
       "score_30d_ago": 59.1,
-      "delta_7d": -0.4000000000000057,
+      "delta_7d": -0.30000000000001137,
       "delta_30d": 17.499999999999993,
       "trend": "stable"
     },
@@ -52,9 +52,9 @@
       "repo": "kylefox/jquery-tablesort",
       "current_score": 54.0,
       "score_7d_ago": 54.2,
-      "score_30d_ago": 55.7,
+      "score_30d_ago": 55.8,
       "delta_7d": -0.20000000000000284,
-      "delta_30d": -1.7000000000000028,
+      "delta_30d": -1.7999999999999972,
       "trend": "stable"
     },
     {
