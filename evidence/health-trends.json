@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-12-23T22:56:11Z",
+  "generated_at_utc": "2026-12-24T06:02:55Z",
   "data_points": 585,
-  "oldest_snapshot": "2026-06-27T04:16:14Z",
+  "oldest_snapshot": "2026-06-27T08:49:54Z",
   "trends": [
     {
       "repo": "extrabacon/python-shell",
@@ -23,11 +23,11 @@
     },
     {
       "repo": "Hellenic/react-hexgrid",
-      "current_score": 64.1,
-      "score_7d_ago": 65.2,
+      "current_score": 64.0,
+      "score_7d_ago": 65.0,
       "score_30d_ago": 65.2,
-      "delta_7d": -1.1000000000000085,
-      "delta_30d": -1.1000000000000085,
+      "delta_7d": -1.0,
+      "delta_30d": -1.2000000000000028,
       "trend": "stable"
     },
     {
@@ -42,18 +42,18 @@
     {
       "repo": "kylefox/jquery-modal",
       "current_score": 54.0,
-      "score_7d_ago": 54.4,
+      "score_7d_ago": 54.3,
       "score_30d_ago": 54.7,
-      "delta_7d": -0.3999999999999986,
+      "delta_7d": -0.29999999999999716,
       "delta_30d": -0.7000000000000028,
       "trend": "stable"
     },
     {
       "repo": "kylefox/jquery-tablesort",
       "current_score": 54.1,
-      "score_7d_ago": 53.9,
+      "score_7d_ago": 53.8,
       "score_30d_ago": 55.8,
-      "delta_7d": 0.20000000000000284,
+      "delta_7d": 0.30000000000000426,
       "delta_30d": -1.6999999999999957,
       "trend": "stable"
     },
