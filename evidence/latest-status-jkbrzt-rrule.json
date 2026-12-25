@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-25T05:59:13Z",
+  "generated_at_utc": "2026-12-25T13:45:47Z",
   "repo": {
     "owner": "jkbrzt",
     "name": "rrule",
@@ -11,9 +11,9 @@
   },
   "npm": {
     "package": "rrule",
-    "downloads_last_week": 5591980,
-    "start": "2026-12-17",
-    "end": "2026-12-23"
+    "downloads_last_week": 5286409,
+    "start": "2026-12-18",
+    "end": "2026-12-24"
   },
   "tracked_prs": [
     {
