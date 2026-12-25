@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-12-24T22:54:41Z",
+  "generated_at_utc": "2026-12-25T05:59:16Z",
   "data_points": 584,
-  "oldest_snapshot": "2026-06-28T04:50:12Z",
+  "oldest_snapshot": "2026-06-28T09:32:39Z",
   "trends": [
     {
       "repo": "extrabacon/python-shell",
@@ -24,9 +24,9 @@
     {
       "repo": "Hellenic/react-hexgrid",
       "current_score": 63.9,
-      "score_7d_ago": 65.0,
+      "score_7d_ago": 64.7,
       "score_30d_ago": 65.3,
-      "delta_7d": -1.1000000000000014,
+      "delta_7d": -0.8000000000000043,
       "delta_30d": -1.3999999999999986,
       "trend": "stable"
     },
