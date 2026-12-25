@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-25T13:45:45Z",
+  "generated_at_utc": "2026-12-25T22:54:31Z",
   "repository": "extrabacon/python-shell",
   "contributor": "dusan-maintains",
   "sla_hours": 24,
@@ -23,7 +23,7 @@
       "last_external_url": "https://github.com/extrabacon/python-shell/pull/320#issuecomment-7518177483",
       "last_own_after_external_at": null,
       "needs_response": true,
-      "hours_since_last_external": 408.47,
+      "hours_since_last_external": 417.62,
       "overdue_sla": true
     }
   ]
