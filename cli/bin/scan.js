@@ -7,7 +7,7 @@ const { scanPackages, scanPackageJson } = require('../lib/api');
 const { computeScore } = require('../lib/scoring');
 const { printReport } = require('../lib/reporter');
 const { printParanoid } = require('../lib/paranoid');
-const { readLockfile } = require('../lib/lockfile');
+const { readLockfile, readWorkspaceDeps } = require('../lib/lockfile');
 const { toHtml } = require('../lib/html');
 const { runDiff } = require('../lib/diff');
 const { toIssuesMarkdown } = require('../lib/issues');
@@ -149,6 +149,17 @@ function readDeps(dir, flags) {
     const deps = Object.keys(pkg.dependencies || {});
     const devDeps = (flags.dev && !flags.prodOnly) ? Object.keys(pkg.devDependencies || {}) : [];
     packages = [...deps, ...devDeps];
+
+    // Detect monorepo workspaces and scan all package.json files, deduplicating
+    // dependencies across workspaces. Works with package-lock.json, yarn.lock
+    // and pnpm-lock.yaml alike (discovery is based on package.json files).
+    const { names: wsNames, workspaces: wsDirs } = readWorkspaceDeps(dir, { dev: !!(flags.dev && !flags.prodOnly) });
+    if (wsNames.length > 0) {
+      packages = [...new Set([...packages, ...wsNames])];
+      if (!flags.json && !flags.sarif && !flags.markdown) {
+        process.stderr.write(`  Detected ${wsNames.length} workspace dependency(ies) across ${wsDirs.length} workspace(s)\n`);
+      }
+    }
   }
 
   // Apply exclusions from config
