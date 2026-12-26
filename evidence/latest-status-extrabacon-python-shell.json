@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-26T05:52:28Z",
+  "generated_at_utc": "2026-12-26T13:01:18Z",
   "repo": {
     "owner": "extrabacon",
     "name": "python-shell",
@@ -11,9 +11,9 @@
   },
   "npm": {
     "package": "python-shell",
-    "downloads_last_week": 1273754,
-    "start": "2026-12-18",
-    "end": "2026-12-24"
+    "downloads_last_week": 1222912,
+    "start": "2026-12-19",
+    "end": "2026-12-25"
   },
   "tracked_prs": [
     {

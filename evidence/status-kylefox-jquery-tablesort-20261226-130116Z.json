@@ -1,19 +1,19 @@
 {
-  "generated_at_utc": "2026-12-05T20:29:19Z",
+  "generated_at_utc": "2026-12-26T13:01:16Z",
   "repo": {
     "owner": "kylefox",
     "name": "jquery-tablesort",
     "html_url": "https://github.com/kylefox/jquery-tablesort",
     "stars": 255,
-    "forks": 95,
-    "open_issues": 15,
+    "forks": 93,
+    "open_issues": 14,
     "pushed_at": "2022-01-14T13:52:41Z"
   },
   "npm": {
     "package": "jquery-tablesort",
-    "downloads_last_week": 47394,
-    "start": "2026-11-28",
-    "end": "2026-12-04"
+    "downloads_last_week": 14132,
+    "start": "2026-12-19",
+    "end": "2026-12-25"
   },
   "tracked_prs": [
     {
