@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-27T05:44:26Z",
+  "generated_at_utc": "2026-12-27T13:15:46Z",
   "summary": {
     "total_projects": 7,
     "average_health_score": 62.2,
@@ -31,9 +31,9 @@
         },
         "popularity": {
           "weight": 0.2,
-          "score": 6.44,
-          "download_score": 6.44,
-          "downloads_last_week": 7324
+          "score": 6.43,
+          "download_score": 6.43,
+          "downloads_last_week": 7177
         },
         "risk": {
           "weight": 0.15,
@@ -44,7 +44,7 @@
         }
       },
       "stars": 2596,
-      "npm_downloads_last_week": 7324,
+      "npm_downloads_last_week": 7177,
       "status_label": "Maintainers Wanted"
     },
     {
@@ -52,7 +52,7 @@
       "repo": "jquery-tablesort",
       "repo_url": "https://github.com/kylefox/jquery-tablesort",
       "package": "jquery-tablesort",
-      "health_score": 54.4,
+      "health_score": 54.3,
       "risk_level": "warning",
       "breakdown": {
         "maintenance": {
@@ -70,9 +70,9 @@
         },
         "popularity": {
           "weight": 0.2,
-          "score": 6.92,
-          "download_score": 6.92,
-          "downloads_last_week": 14132
+          "score": 6.86,
+          "download_score": 6.86,
+          "downloads_last_week": 13005
         },
         "risk": {
           "weight": 0.15,
@@ -83,7 +83,7 @@
         }
       },
       "stars": 255,
-      "npm_downloads_last_week": 14132,
+      "npm_downloads_last_week": 13005,
       "status_label": "Maintainers Wanted"
     },
     {
@@ -117,11 +117,11 @@
           "weight": 0.15,
           "score": 7.0,
           "days_since_push": 0.0,
-          "open_issues": 539,
+          "open_issues": 518,
           "open_tracked_prs": 0
         }
       },
-      "stars": 4055,
+      "stars": 4059,
       "npm_downloads_last_week": 0,
       "status_label": "Merged"
     },
@@ -130,13 +130,13 @@
       "repo": "grafana",
       "repo_url": "https://github.com/grafana/grafana",
       "package": null,
-      "health_score": 62.1,
+      "health_score": 62.2,
       "risk_level": "healthy",
       "breakdown": {
         "maintenance": {
           "weight": 0.4,
-          "score": 6.66,
-          "push_recency": 9.98,
+          "score": 6.67,
+          "push_recency": 10.0,
           "issue_ratio": 0.0,
           "pr_response": 10.0
         },
@@ -155,12 +155,12 @@
         "risk": {
           "weight": 0.15,
           "score": 7.0,
-          "days_since_push": 1.0,
-          "open_issues": 3138,
+          "days_since_push": 0.0,
+          "open_issues": 3144,
           "open_tracked_prs": 0
         }
       },
-      "stars": 78601,
+      "stars": 78602,
       "npm_downloads_last_week": 0,
       "status_label": "Open"
     },
@@ -175,7 +175,7 @@
         "maintenance": {
           "weight": 0.4,
           "score": 5.48,
-          "push_recency": 6.44,
+          "push_recency": 6.43,
           "issue_ratio": 0.0,
           "pr_response": 10.0
         },
@@ -187,20 +187,20 @@
         },
         "popularity": {
           "weight": 0.2,
-          "score": 5.42,
-          "download_score": 5.42,
-          "downloads_last_week": 1794
+          "score": 5.43,
+          "download_score": 5.43,
+          "downloads_last_week": 1814
         },
         "risk": {
           "weight": 0.15,
           "score": 10.0,
-          "days_since_push": 114.0,
+          "days_since_push": 115.0,
           "open_issues": 33,
           "open_tracked_prs": 0
         }
       },
       "stars": 353,
-      "npm_downloads_last_week": 1794,
+      "npm_downloads_last_week": 1814,
       "status_label": "Maintainer Needed"
     },
     {
@@ -213,8 +213,8 @@
       "breakdown": {
         "maintenance": {
           "weight": 0.4,
-          "score": 3.15,
-          "push_recency": 9.44,
+          "score": 3.14,
+          "push_recency": 9.43,
           "issue_ratio": 0.0,
           "pr_response": 0.0
         },
@@ -228,7 +228,7 @@
           "weight": 0.2,
           "score": 10.0,
           "download_score": 10.0,
-          "downloads_last_week": 1222912
+          "downloads_last_week": 1206723
         },
         "risk": {
           "weight": 0.15,
@@ -239,7 +239,7 @@
         }
       },
       "stars": 2154,
-      "npm_downloads_last_week": 1222912,
+      "npm_downloads_last_week": 1206723,
       "status_label": "Maintainer Gap"
     },
     {
@@ -253,7 +253,7 @@
         "maintenance": {
           "weight": 0.4,
           "score": 6.26,
-          "push_recency": 8.79,
+          "push_recency": 8.78,
           "issue_ratio": 0.0,
           "pr_response": 10.0
         },
@@ -267,18 +267,18 @@
           "weight": 0.2,
           "score": 10.0,
           "download_score": 10.0,
-          "downloads_last_week": 4916079
+          "downloads_last_week": 4940807
         },
         "risk": {
           "weight": 0.15,
           "score": 6.5,
-          "days_since_push": 33.0,
+          "days_since_push": 34.0,
           "open_issues": 234,
           "open_tracked_prs": 1
         }
       },
       "stars": 3760,
-      "npm_downloads_last_week": 4916079,
+      "npm_downloads_last_week": 4940807,
       "status_label": "Open Backlog"
     }
   ]
