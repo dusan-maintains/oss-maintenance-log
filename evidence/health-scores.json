@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-28T06:31:05Z",
+  "generated_at_utc": "2026-12-28T22:27:44Z",
   "summary": {
     "total_projects": 7,
     "average_health_score": 62.2,
@@ -31,20 +31,20 @@
         },
         "popularity": {
           "weight": 0.2,
-          "score": 6.43,
-          "download_score": 6.43,
-          "downloads_last_week": 7177
+          "score": 6.42,
+          "download_score": 6.42,
+          "downloads_last_week": 7150
         },
         "risk": {
           "weight": 0.15,
           "score": 4.0,
-          "days_since_push": 984.0,
+          "days_since_push": 985.0,
           "open_issues": 79,
           "open_tracked_prs": 3
         }
       },
       "stars": 2596,
-      "npm_downloads_last_week": 7177,
+      "npm_downloads_last_week": 7150,
       "status_label": "Maintainers Wanted"
     },
     {
@@ -70,9 +70,9 @@
         },
         "popularity": {
           "weight": 0.2,
-          "score": 6.86,
-          "download_score": 6.86,
-          "downloads_last_week": 13005
+          "score": 6.84,
+          "download_score": 6.84,
+          "downloads_last_week": 12754
         },
         "risk": {
           "weight": 0.15,
@@ -83,7 +83,7 @@
         }
       },
       "stars": 255,
-      "npm_downloads_last_week": 13005,
+      "npm_downloads_last_week": 12754,
       "status_label": "Maintainers Wanted"
     },
     {
@@ -117,11 +117,11 @@
           "weight": 0.15,
           "score": 7.0,
           "days_since_push": 0.0,
-          "open_issues": 504,
+          "open_issues": 493,
           "open_tracked_prs": 0
         }
       },
-      "stars": 4066,
+      "stars": 4070,
       "npm_downloads_last_week": 0,
       "status_label": "Merged"
     },
@@ -156,11 +156,11 @@
           "weight": 0.15,
           "score": 7.0,
           "days_since_push": 0.0,
-          "open_issues": 3138,
+          "open_issues": 3161,
           "open_tracked_prs": 0
         }
       },
-      "stars": 78624,
+      "stars": 78632,
       "npm_downloads_last_week": 0,
       "status_label": "Open"
     },
@@ -174,8 +174,8 @@
       "breakdown": {
         "maintenance": {
           "weight": 0.4,
-          "score": 5.47,
-          "push_recency": 6.41,
+          "score": 5.46,
+          "push_recency": 6.39,
           "issue_ratio": 0.0,
           "pr_response": 10.0
         },
@@ -187,20 +187,20 @@
         },
         "popularity": {
           "weight": 0.2,
-          "score": 5.43,
-          "download_score": 5.43,
-          "downloads_last_week": 1814
+          "score": 5.46,
+          "download_score": 5.46,
+          "downloads_last_week": 1875
         },
         "risk": {
           "weight": 0.15,
           "score": 10.0,
-          "days_since_push": 115.0,
+          "days_since_push": 116.0,
           "open_issues": 33,
           "open_tracked_prs": 0
         }
       },
       "stars": 353,
-      "npm_downloads_last_week": 1814,
+      "npm_downloads_last_week": 1875,
       "status_label": "Maintainer Needed"
     },
     {
@@ -214,7 +214,7 @@
         "maintenance": {
           "weight": 0.4,
           "score": 3.13,
-          "push_recency": 9.4,
+          "push_recency": 9.38,
           "issue_ratio": 0.0,
           "pr_response": 0.0
         },
@@ -228,18 +228,18 @@
           "weight": 0.2,
           "score": 10.0,
           "download_score": 10.0,
-          "downloads_last_week": 1206723
+          "downloads_last_week": 1183262
         },
         "risk": {
           "weight": 0.15,
           "score": 8.0,
-          "days_since_push": 16.0,
+          "days_since_push": 17.0,
           "open_issues": 80,
           "open_tracked_prs": 1
         }
       },
-      "stars": 2154,
-      "npm_downloads_last_week": 1206723,
+      "stars": 2153,
+      "npm_downloads_last_week": 1183262,
       "status_label": "Maintainer Gap"
     },
     {
@@ -253,7 +253,7 @@
         "maintenance": {
           "weight": 0.4,
           "score": 6.25,
-          "push_recency": 8.76,
+          "push_recency": 8.74,
           "issue_ratio": 0.0,
           "pr_response": 10.0
         },
@@ -267,18 +267,18 @@
           "weight": 0.2,
           "score": 10.0,
           "download_score": 10.0,
-          "downloads_last_week": 4940807
+          "downloads_last_week": 5013586
         },
         "risk": {
           "weight": 0.15,
           "score": 6.5,
-          "days_since_push": 34.0,
+          "days_since_push": 35.0,
           "open_issues": 234,
           "open_tracked_prs": 1
         }
       },
       "stars": 3760,
-      "npm_downloads_last_week": 4940807,
+      "npm_downloads_last_week": 5013586,
       "status_label": "Open Backlog"
     }
   ]

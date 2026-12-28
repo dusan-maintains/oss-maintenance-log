@@ -1,19 +1,19 @@
 {
-  "generated_at_utc": "2026-12-10T03:00:01Z",
+  "generated_at_utc": "2026-12-28T22:27:42Z",
   "repo": {
     "owner": "Hellenic",
     "name": "react-hexgrid",
     "html_url": "https://github.com/Hellenic/react-hexgrid",
-    "stars": 354,
+    "stars": 353,
     "forks": 136,
-    "open_issues": 34,
+    "open_issues": 33,
     "pushed_at": "2026-09-03T18:39:43Z"
   },
   "npm": {
     "package": "react-hexgrid",
-    "downloads_last_week": 4296,
-    "start": "2026-12-02",
-    "end": "2026-12-08"
+    "downloads_last_week": 1875,
+    "start": "2026-12-21",
+    "end": "2026-12-27"
   },
   "tracked_prs": [
     {
