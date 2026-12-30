@@ -1,19 +1,19 @@
 {
-  "generated_at_utc": "2026-12-13T04:24:56Z",
+  "generated_at_utc": "2026-12-30T19:30:50Z",
   "repo": {
     "owner": "jkbrzt",
     "name": "rrule",
     "html_url": "https://github.com/jkbrzt/rrule",
-    "stars": 3760,
-    "forks": 571,
-    "open_issues": 230,
+    "stars": 3759,
+    "forks": 579,
+    "open_issues": 235,
     "pushed_at": "2026-11-23T20:40:30Z"
   },
   "npm": {
     "package": "rrule",
-    "downloads_last_week": 5935937,
-    "start": "2026-12-05",
-    "end": "2026-12-11"
+    "downloads_last_week": 4680502,
+    "start": "2026-12-23",
+    "end": "2026-12-29"
   },
   "tracked_prs": [
     {

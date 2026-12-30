@@ -1,19 +1,19 @@
 {
-  "generated_at_utc": "2026-12-13T04:24:49Z",
+  "generated_at_utc": "2026-12-30T19:30:42Z",
   "repo": {
     "owner": "kylefox",
     "name": "jquery-modal",
     "html_url": "https://github.com/kylefox/jquery-modal",
     "stars": 2596,
-    "forks": 648,
+    "forks": 647,
     "open_issues": 79,
     "pushed_at": "2024-04-18T03:52:43Z"
   },
   "npm": {
     "package": "jquery-modal",
-    "downloads_last_week": 10277,
-    "start": "2026-12-05",
-    "end": "2026-12-11"
+    "downloads_last_week": 7579,
+    "start": "2026-12-23",
+    "end": "2026-12-29"
   },
   "tracked_prs": [
     {
