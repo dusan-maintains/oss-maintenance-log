@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-31T06:20:30Z",
+  "generated_at_utc": "2026-12-31T19:50:37Z",
   "repo": {
     "owner": "kylefox",
     "name": "jquery-tablesort",
@@ -11,9 +11,9 @@
   },
   "npm": {
     "package": "jquery-tablesort",
-    "downloads_last_week": 6749,
-    "start": "2026-12-23",
-    "end": "2026-12-29"
+    "downloads_last_week": 5942,
+    "start": "2026-12-24",
+    "end": "2026-12-30"
   },
   "tracked_prs": [
     {
