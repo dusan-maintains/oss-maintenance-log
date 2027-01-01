@@ -1,6 +1,6 @@
 # Package Health Scores
 
-Generated: 2027-01-01T06:54:10Z
+Generated: 2027-01-01T19:52:07Z
 
 ## Summary
 - Average health score: **61.9 / 100**
@@ -11,13 +11,13 @@ Generated: 2027-01-01T06:54:10Z
 ## Scores
 | Package | Health Score | Risk | Maintenance | Community | Popularity | Downloads/wk | Stars |
 |---|---|---|---|---|---|---|---|
-| [kylefox/jquery-tablesort](https://github.com/kylefox/jquery-tablesort) | 🟡 **53.2** | warning | 4.34 | 6 | 6.29 | 5942 | 255 |
-| [kylefox/jquery-modal](https://github.com/kylefox/jquery-modal) | 🟡 **53.9** | warning | 3.41 | 8.53 | 6.47 | 7577 | 2596 |
-| [lingdojo/kana-dojo](https://github.com/lingdojo/kana-dojo) | 🟢 **61.0** | healthy | 6.67 | 9.52 | 0 | 0 | 4086 |
-| [grafana/grafana](https://github.com/grafana/grafana) | 🟢 **62.2** | healthy | 6.66 | 10 | 0 | 0 | 78704 |
-| [Hellenic/react-hexgrid](https://github.com/Hellenic/react-hexgrid) | 🟢 **63.4** | healthy | 5.44 | 6.42 | 5.31 | 1542 | 353 |
-| [extrabacon/python-shell](https://github.com/extrabacon/python-shell) | 🟢 **63.7** | healthy | 3.09 | 7.76 | 10 | 1073863 | 2153 |
-| [jkbrzt/rrule](https://github.com/jkbrzt/rrule) | 🟢 **76.2** | healthy | 6.21 | 8.65 | 10 | 4457673 | 3759 |
+| [kylefox/jquery-tablesort](https://github.com/kylefox/jquery-tablesort) | 🟡 **53.0** | warning | 4.34 | 6 | 6.18 | 5072 | 255 |
+| [kylefox/jquery-modal](https://github.com/kylefox/jquery-modal) | 🟡 **53.9** | warning | 3.41 | 8.53 | 6.46 | 7521 | 2596 |
+| [lingdojo/kana-dojo](https://github.com/lingdojo/kana-dojo) | 🟢 **61.0** | healthy | 6.67 | 9.52 | 0 | 0 | 4091 |
+| [grafana/grafana](https://github.com/grafana/grafana) | 🟢 **62.2** | healthy | 6.67 | 10 | 0 | 0 | 78718 |
+| [Hellenic/react-hexgrid](https://github.com/Hellenic/react-hexgrid) | 🟢 **63.2** | healthy | 5.43 | 6.42 | 5.23 | 1372 | 353 |
+| [extrabacon/python-shell](https://github.com/extrabacon/python-shell) | 🟢 **63.7** | healthy | 3.08 | 7.76 | 10 | 1054552 | 2153 |
+| [jkbrzt/rrule](https://github.com/jkbrzt/rrule) | 🟢 **76.2** | healthy | 6.20 | 8.66 | 10 | 4394047 | 3759 |
 
 ### Scoring Methodology
 | Category | Weight | What it measures |

@@ -1,60 +1,60 @@
 {
-  "generated_at_utc": "2027-01-01T06:54:10Z",
-  "data_points": 573,
-  "oldest_snapshot": "2026-07-05T09:22:34Z",
+  "generated_at_utc": "2027-01-01T19:52:07Z",
+  "data_points": 571,
+  "oldest_snapshot": "2026-07-06T04:38:46Z",
   "trends": [
     {
       "repo": "extrabacon/python-shell",
       "current_score": 63.7,
-      "score_7d_ago": 64.1,
+      "score_7d_ago": 64.0,
       "score_30d_ago": 53.0,
-      "delta_7d": -0.3999999999999915,
+      "delta_7d": -0.29999999999999716,
       "delta_30d": 10.700000000000003,
       "trend": "stable"
     },
     {
       "repo": "grafana/grafana",
       "current_score": 62.2,
-      "score_7d_ago": 62.2,
+      "score_7d_ago": 62.1,
       "score_30d_ago": 62.2,
-      "delta_7d": 0.0,
+      "delta_7d": 0.10000000000000142,
       "delta_30d": 0.0,
       "trend": "stable"
     },
     {
       "repo": "Hellenic/react-hexgrid",
-      "current_score": 63.4,
-      "score_7d_ago": 63.9,
-      "score_30d_ago": 64.9,
-      "delta_7d": -0.5,
-      "delta_30d": -1.500000000000007,
+      "current_score": 63.2,
+      "score_7d_ago": 63.8,
+      "score_30d_ago": 65.1,
+      "delta_7d": -0.5999999999999943,
+      "delta_30d": -1.8999999999999915,
       "trend": "stable"
     },
     {
       "repo": "jkbrzt/rrule",
       "current_score": 76.2,
       "score_7d_ago": 76.5,
-      "score_30d_ago": 77.6,
+      "score_30d_ago": 77.5,
       "delta_7d": -0.29999999999999716,
-      "delta_30d": -1.3999999999999915,
+      "delta_30d": -1.2999999999999972,
       "trend": "stable"
     },
     {
       "repo": "kylefox/jquery-modal",
       "current_score": 53.9,
       "score_7d_ago": 54.0,
-      "score_30d_ago": 54.2,
+      "score_30d_ago": 54.3,
       "delta_7d": -0.10000000000000142,
-      "delta_30d": -0.30000000000000426,
+      "delta_30d": -0.3999999999999986,
       "trend": "stable"
     },
     {
       "repo": "kylefox/jquery-tablesort",
-      "current_score": 53.2,
+      "current_score": 53.0,
       "score_7d_ago": 54.6,
       "score_30d_ago": 55.1,
-      "delta_7d": -1.3999999999999986,
-      "delta_30d": -1.8999999999999986,
+      "delta_7d": -1.6000000000000014,
+      "delta_30d": -2.1000000000000014,
       "trend": "stable"
     },
     {
