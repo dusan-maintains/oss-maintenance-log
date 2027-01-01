@@ -67,4 +67,142 @@ function readLockfile(dir, opts) {
   return { names: [], source: null };
 }
 
-module.exports = { readLockfile };
+// --- Workspace detection ---------------------------------------------------
+
+// Convert a simple glob pattern to an anchored regex. Supports `*`, `**`, `?`
+// and escapes regex metacharacters. No external dependencies.
+function globToRegex(pattern) {
+  let re = '';
+  let i = 0;
+  while (i < pattern.length) {
+    const c = pattern[i];
+    if (c === '*' && pattern[i + 1] === '*') {
+      re += '.*';
+      i += 2;
+    } else if (c === '*') {
+      re += '[^/]*';
+      i += 1;
+    } else if (c === '?') {
+      re += '[^/]';
+      i += 1;
+    } else if (c === '.') {
+      re += '\\.';
+      i += 1;
+    } else if ('+^${}()|[]\\'.includes(c)) {
+      re += '\\' + c;
+      i += 1;
+    } else {
+      re += c;
+      i += 1;
+    }
+  }
+  return new RegExp('^' + re + '$');
+}
+
+function normalizeGlob(pattern) {
+  return pattern.replace(/^\.\//, '').replace(/\/+$/, '');
+}
+
+// Parse a minimal pnpm-workspace.yaml `packages:` list without a YAML dep.
+function parsePnpmWorkspace(txt) {
+  const patterns = [];
+  let inPackages = false;
+  for (const line of txt.split('\n')) {
+    const trimmed = line.trim();
+    if (!trimmed || trimmed.startsWith('#')) continue;
+    if (trimmed === 'packages:') { inPackages = true; continue; }
+    if (inPackages) {
+      // Stop at a new top-level key.
+      if (/^[^\s-]/.test(trimmed) && !trimmed.startsWith('-')) break;
+      const m = trimmed.match(/^[-*]\s*['"]?([^'"]+)['"]?\s*$/);
+      if (m) patterns.push(m[1]);
+    }
+  }
+  return patterns;
+}
+
+// Collect dependency names from every workspace package.json matched by the
+// root package.json `workspaces` globs (or pnpm-workspace.yaml). Dependencies
+// are deduplicated across workspaces. Works regardless of which lockfile
+// (package-lock.json, yarn.lock, pnpm-lock.yaml) is present.
+function readWorkspaceDeps(dir, opts) {
+  const includeDev = !!(opts && opts.dev);
+  const pkgPath = path.join(dir, 'package.json');
+  if (!fs.existsSync(pkgPath)) return { names: [], workspaces: [] };
+
+  let pkg;
+  try {
+    pkg = JSON.parse(fs.readFileSync(pkgPath, 'utf8'));
+  } catch (e) {
+    return { names: [], workspaces: [] };
+  }
+
+  const patterns = [];
+  const ws = pkg.workspaces;
+  if (Array.isArray(ws)) {
+    patterns.push(...ws);
+  } else if (ws && typeof ws === 'object' && Array.isArray(ws.packages)) {
+    patterns.push(...ws.packages);
+  }
+
+  const pnpmWs = path.join(dir, 'pnpm-workspace.yaml');
+  if (fs.existsSync(pnpmWs)) {
+    try {
+      patterns.push(...parsePnpmWorkspace(fs.readFileSync(pnpmWs, 'utf8')));
+    } catch (e) { /* ignore invalid pnpm-workspace.yaml */ }
+  }
+
+  if (patterns.length === 0) return { names: [], workspaces: [] };
+
+  const includeRegexes = [];
+  const excludeRegexes = [];
+  for (const raw of patterns) {
+    if (typeof raw !== 'string') continue;
+    const isNeg = raw.startsWith('!');
+    const cleaned = normalizeGlob(isNeg ? raw.slice(1) : raw);
+    if (!cleaned) continue;
+    (isNeg ? excludeRegexes : includeRegexes).push(globToRegex(cleaned));
+  }
+  if (includeRegexes.length === 0) return { names: [], workspaces: [] };
+
+  const foundDirs = [];
+  const visited = new Set();
+  const stack = [dir];
+  while (stack.length) {
+    const current = stack.pop();
+    let entries;
+    try {
+      entries = fs.readdirSync(current, { withFileTypes: true });
+    } catch (e) { continue; }
+    for (const entry of entries) {
+      if (entry.name === 'node_modules' || entry.name.startsWith('.')) continue;
+      const full = path.join(current, entry.name);
+      if (!entry.isDirectory()) continue;
+      const rel = path.relative(dir, full).replace(/\\/g, '/');
+      if (includeRegexes.some(r => r.test(rel)) && !excludeRegexes.some(r => r.test(rel)) && !visited.has(full)) {
+        visited.add(full);
+        foundDirs.push(full);
+      }
+      stack.push(full);
+    }
+  }
+
+  const names = new Set();
+  const workspaces = [];
+  for (const wdir of foundDirs) {
+    const wpkgPath = path.join(wdir, 'package.json');
+    if (!fs.existsSync(wpkgPath)) continue;
+    try {
+      const wpkg = JSON.parse(fs.readFileSync(wpkgPath, 'utf8'));
+      for (const name of Object.keys(wpkg.dependencies || {})) names.add(name);
+      if (includeDev) {
+        for (const name of Object.keys(wpkg.devDependencies || {})) names.add(name);
+      }
+      workspaces.push(wpkgPath);
+    } catch (e) { /* ignore invalid workspace package.json */ }
+  }
+
+  return { names: [...names], workspaces };
+}
+
+module.exports = { readLockfile, readWorkspaceDeps };
