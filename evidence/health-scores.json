@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2027-01-01T19:52:07Z",
+  "generated_at_utc": "2027-01-02T06:12:18Z",
   "summary": {
     "total_projects": 7,
     "average_health_score": 61.9,
@@ -38,7 +38,7 @@
         "risk": {
           "weight": 0.15,
           "score": 5.5,
-          "days_since_push": 1813.0,
+          "days_since_push": 1814.0,
           "open_issues": 14,
           "open_tracked_prs": 1
         }
@@ -117,7 +117,7 @@
           "weight": 0.15,
           "score": 7.0,
           "days_since_push": 0.0,
-          "open_issues": 554,
+          "open_issues": 553,
           "open_tracked_prs": 0
         }
       },
@@ -130,13 +130,13 @@
       "repo": "grafana",
       "repo_url": "https://github.com/grafana/grafana",
       "package": null,
-      "health_score": 62.2,
+      "health_score": 62.1,
       "risk_level": "healthy",
       "breakdown": {
         "maintenance": {
           "weight": 0.4,
-          "score": 6.67,
-          "push_recency": 10.0,
+          "score": 6.66,
+          "push_recency": 9.98,
           "issue_ratio": 0.0,
           "pr_response": 10.0
         },
@@ -155,12 +155,12 @@
         "risk": {
           "weight": 0.15,
           "score": 7.0,
-          "days_since_push": 0.0,
-          "open_issues": 3134,
+          "days_since_push": 1.0,
+          "open_issues": 3126,
           "open_tracked_prs": 0
         }
       },
-      "stars": 78718,
+      "stars": 78724,
       "npm_downloads_last_week": 0,
       "status_label": "Open"
     },
@@ -175,14 +175,14 @@
         "maintenance": {
           "weight": 0.4,
           "score": 5.43,
-          "push_recency": 6.3,
+          "push_recency": 6.29,
           "issue_ratio": 0.0,
           "pr_response": 10.0
         },
         "community": {
           "weight": 0.25,
           "score": 6.42,
-          "stars_score": 6.37,
+          "stars_score": 6.38,
           "forks_score": 6.47
         },
         "popularity": {
@@ -199,7 +199,7 @@
           "open_tracked_prs": 0
         }
       },
-      "stars": 353,
+      "stars": 354,
       "npm_downloads_last_week": 1372,
       "status_label": "Maintainer Needed"
     },
@@ -213,8 +213,8 @@
       "breakdown": {
         "maintenance": {
           "weight": 0.4,
-          "score": 3.08,
-          "push_recency": 9.24,
+          "score": 3.07,
+          "push_recency": 9.22,
           "issue_ratio": 0.0,
           "pr_response": 0.0
         },
@@ -253,7 +253,7 @@
         "maintenance": {
           "weight": 0.4,
           "score": 6.20,
-          "push_recency": 8.61,
+          "push_recency": 8.59,
           "issue_ratio": 0.0,
           "pr_response": 10.0
         },

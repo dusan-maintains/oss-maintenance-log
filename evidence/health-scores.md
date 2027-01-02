@@ -1,6 +1,6 @@
 # Package Health Scores
 
-Generated: 2027-01-01T19:52:07Z
+Generated: 2027-01-02T06:12:18Z
 
 ## Summary
 - Average health score: **61.9 / 100**
@@ -14,9 +14,9 @@ Generated: 2027-01-01T19:52:07Z
 | [kylefox/jquery-tablesort](https://github.com/kylefox/jquery-tablesort) | 🟡 **53.0** | warning | 4.34 | 6 | 6.18 | 5072 | 255 |
 | [kylefox/jquery-modal](https://github.com/kylefox/jquery-modal) | 🟡 **53.9** | warning | 3.41 | 8.53 | 6.46 | 7521 | 2596 |
 | [lingdojo/kana-dojo](https://github.com/lingdojo/kana-dojo) | 🟢 **61.0** | healthy | 6.67 | 9.52 | 0 | 0 | 4091 |
-| [grafana/grafana](https://github.com/grafana/grafana) | 🟢 **62.2** | healthy | 6.67 | 10 | 0 | 0 | 78718 |
-| [Hellenic/react-hexgrid](https://github.com/Hellenic/react-hexgrid) | 🟢 **63.2** | healthy | 5.43 | 6.42 | 5.23 | 1372 | 353 |
-| [extrabacon/python-shell](https://github.com/extrabacon/python-shell) | 🟢 **63.7** | healthy | 3.08 | 7.76 | 10 | 1054552 | 2153 |
+| [grafana/grafana](https://github.com/grafana/grafana) | 🟢 **62.1** | healthy | 6.66 | 10 | 0 | 0 | 78724 |
+| [Hellenic/react-hexgrid](https://github.com/Hellenic/react-hexgrid) | 🟢 **63.2** | healthy | 5.43 | 6.42 | 5.23 | 1372 | 354 |
+| [extrabacon/python-shell](https://github.com/extrabacon/python-shell) | 🟢 **63.7** | healthy | 3.07 | 7.76 | 10 | 1054552 | 2153 |
 | [jkbrzt/rrule](https://github.com/jkbrzt/rrule) | 🟢 **76.2** | healthy | 6.20 | 8.66 | 10 | 4394047 | 3759 |
 
 ### Scoring Methodology

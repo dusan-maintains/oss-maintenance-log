@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2027-01-01T19:52:07Z",
+  "generated_at_utc": "2027-01-02T06:12:18Z",
   "data_points": 571,
-  "oldest_snapshot": "2026-07-06T04:38:46Z",
+  "oldest_snapshot": "2026-07-06T11:02:26Z",
   "trends": [
     {
       "repo": "extrabacon/python-shell",
@@ -14,11 +14,11 @@
     },
     {
       "repo": "grafana/grafana",
-      "current_score": 62.2,
+      "current_score": 62.1,
       "score_7d_ago": 62.1,
       "score_30d_ago": 62.2,
-      "delta_7d": 0.10000000000000142,
-      "delta_30d": 0.0,
+      "delta_7d": 0.0,
+      "delta_30d": -0.10000000000000142,
       "trend": "stable"
     },
     {
@@ -42,18 +42,18 @@
     {
       "repo": "kylefox/jquery-modal",
       "current_score": 53.9,
-      "score_7d_ago": 54.0,
+      "score_7d_ago": 53.8,
       "score_30d_ago": 54.3,
-      "delta_7d": -0.10000000000000142,
+      "delta_7d": 0.10000000000000142,
       "delta_30d": -0.3999999999999986,
       "trend": "stable"
     },
     {
       "repo": "kylefox/jquery-tablesort",
       "current_score": 53.0,
-      "score_7d_ago": 54.6,
+      "score_7d_ago": 54.4,
       "score_30d_ago": 55.1,
-      "delta_7d": -1.6000000000000014,
+      "delta_7d": -1.3999999999999986,
       "delta_30d": -2.1000000000000014,
       "trend": "stable"
     },

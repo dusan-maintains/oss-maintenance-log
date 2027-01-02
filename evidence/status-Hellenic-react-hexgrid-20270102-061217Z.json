@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-16T21:04:06Z",
+  "generated_at_utc": "2027-01-02T06:12:17Z",
   "repo": {
     "owner": "Hellenic",
     "name": "react-hexgrid",
@@ -11,9 +11,9 @@
   },
   "npm": {
     "package": "react-hexgrid",
-    "downloads_last_week": 3687,
-    "start": "2026-12-09",
-    "end": "2026-12-15"
+    "downloads_last_week": 1372,
+    "start": "2026-12-25",
+    "end": "2026-12-31"
   },
   "tracked_prs": [
     {
